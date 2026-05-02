@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%234487bf'/%3E%3Ctext x='50' y='67' font-size='48' text-anchor='middle' fill='white' font-weight='bold'%3EE%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/png" sizes="192x192" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%234487bf'/%3E%3Ctext x='96' y='128' font-size='96' text-anchor='middle' fill='white' font-weight='bold'%3EE%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' fill='%234487bf'/%3E%3Ctext x='96' y='128' font-size='96' text-anchor='middle' fill='white' font-weight='bold'%3EE%3C/text%3E%3C/svg%3E">
+
+    <!-- THEME COLOR -->
+    <meta name="theme-color" content="#0D1E2E" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0A1929" media="(prefers-color-scheme: dark)">
+
+    <!-- SEO META -->
+    <title>Home Cleaning &amp; In-Home Care Worcester MA | Same Person Every Visit | EverCare</title>
+    <meta name="description" content="Professional home cleaning &amp; CNA-certified in-home care in Central MA. Same trusted professional every visit. Background-checked, insured, no contracts. From $120 cleaning, $22/hr care.">
+    <link rel="canonical" href="https://evercarehomeservice.com/">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="US-MA">
+    <meta name="geo.placename" content="Worcester, Massachusetts">
+    <meta name="geo.position" content="42.2626;-71.8023">
+    <meta name="ICBM" content="42.2626, -71.8023">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://evercarehomeservice.com/">
+    <meta property="og:title" content="Home Cleaning &amp; In-Home Care Worcester MA | Same Person Every Visit | EverCare">
+    <meta property="og:description" content="Professional home cleaning &amp; CNA-certified in-home care in Central MA. Same trusted professional every visit. Background-checked, insured, no contracts.">
+    <meta property="og:image" content="https://evercarehomeservice.com/assets/og-image.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="EverCare Home Services">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home Cleaning &amp; In-Home Care | Worcester, MA | EverCare">
+    <meta name="twitter:description" content="Professional home cleaning &amp; CNA-certified in-home care in Central MA. Same trusted professional every visit. Background-checked, insured, no contracts.">
+    <meta name="twitter:image" content="https://evercarehomeservice.com/assets/og-image.jpg">
+
+    <!-- PREFETCH / PRECONNECT -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="prefetch" href="/pricing">
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
+
+    <!-- SCHEMA ORG (estático) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "@id": "#local-business",
+            "name": "EverCare Home Services",
+            "description": "Professional home cleaning and CNA-certified in-home care across Worcester and Central Massachusetts. Locally owned, fully insured, no contracts.",
+            "url": "https://evercarehomeservice.com/",
+            "telephone": "+15087361263",
+            "email": "info@evercarehomeservice.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Worcester", "addressRegion": "MA", "addressCountry": "US" },
+            "geo": { "@type": "GeoCoordinates", "latitude": "42.2626", "longitude": "-71.8023" },
+            "areaServed": ["Worcester","Shrewsbury","Auburn","Holden","Millbury","West Boylston","Leicester","Grafton","Northborough","Westborough","Southborough","Marlborough","Hudson","Hopkinton","Bolton","Stow","Spencer","Framingham","Natick","Sudbury","Wayland","Sherborn","Wellesley","Newton","Needham","Acton","Weston","Concord","Lexington"],
+            "foundingDate": "2024",
+            "knowsLanguage": ["en","pt-BR"],
+            "priceRange": "$$",
+            "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5", "bestRating": "5", "reviewCount": 47 },
+            "sameAs": ["https://www.facebook.com/evercarehomeservice/","https://www.instagram.com/homeservicesevercare/"],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Home Services",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Home Cleaning",
+                            "description": "Professional home cleaning in Worcester and Central MA. Same trusted cleaner every visit, from $120.",
+                            "offers": { "@type": "Offer", "price": "120", "priceCurrency": "USD" },
+                            "areaServed": ["Worcester","Shrewsbury","Framingham","Holden","Auburn","Natick","Newton","Wellesley"]
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "In-Home Care",
+                            "description": "CNA-certified in-home care in Worcester and Central MA. From $22/hr, same caregiver every visit.",
+                            "offers": { "@type": "Offer", "price": "22", "priceCurrency": "USD", "unitText": "HOUR" },
+                            "areaServed": ["Worcester","Shrewsbury","Framingham","Holden","Auburn","Natick","Newton","Wellesley"]
+                        }
+                    }
+                ]
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                { "@type": "Question", "name": "How much does home cleaning cost?", "acceptedAnswer": { "@type": "Answer", "text": "Regular cleaning starts at $120. Deep cleans from $180. Move-in/out from $200." } },
+                { "@type": "Question", "name": "How quickly can care start?", "acceptedAnswer": { "@type": "Answer", "text": "Usually within the same week. For urgent cases, often 24-48 hours." } },
+                { "@type": "Question", "name": "Do you send the same person every visit?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — always. One dedicated professional, every single time. No strangers." } },
+                { "@type": "Question", "name": "Are there contracts?", "acceptedAnswer": { "@type": "Answer", "text": "No contracts. No cancellation fees. No minimum visits." } }
+            ]
+        }
+    </script>
+    <script type="application/ld+json">
+        { "@context": "https://schema.org", "@type": "Person", "name": "Lalesca", "familyName": "Braga", "jobTitle": "Co-founder & CNA", "description": "CNA with 5+ years ICU and memory care experience. Hand-selects every caregiver at EverCare.", "affiliation": { "@id": "#local-business" } }
+    </script>
+    <script type="application/ld+json">
+        { "@context": "https://schema.org", "@type": "Person", "name": "Renan", "familyName": "Braga", "jobTitle": "Co-founder & Operations", "description": "Handles operations, scheduling, and client communication. Responds within the hour, 7 days a week.", "affiliation": { "@id": "#local-business" } }
+    </script>
+
+    <style>
+        /* ═══════════════════════════════════════════════════════════
+           DESIGN SYSTEM — EverCare Home Services (v2)
+           CSS COMPLETO — Extraído do HTML original + novas classes
+           ═══════════════════════════════════════════════════════════  */
+        :root {
+            --cream:        #F4F9FC;
+            --cream-dark:   #E8F2F8;
+            --sage:         #4487bf;
+            --sage-light:   #56c2c1;
+            --sage-pale:    #E3F2FA;
+            --gold:         #6B8E23;
+            --gold-light:   #c6d75d;
+            --charcoal:     #0D1E2E;
+            --charcoal-mid: #1E3A52;
+            --warm-gray:    #6B8A9E;
+            --white:        #FFFFFF;
+            --display:      'Plus Jakarta Sans', system-ui, sans-serif;
+            --body:         'Plus Jakarta Sans', system-ui, sans-serif;
+            --radius:       4px;
+            --radius-lg:    14px;
+            --ease:         cubic-bezier(.22,1,.36,1);
+            --trans:        0.32s var(--ease);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        body {
+            font-family: var(--body);
+            color: var(--charcoal);
+            background: var(--cream);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1,h2,h3,h4 { font-family: var(--display); line-height: 1.15; font-weight: 700; }
+        a { text-decoration: none; color: inherit; }
+        img { display: block; max-width: 100%; }
+        ::selection { background: var(--sage); color: #fff; }
+        .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+        *:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+
+        @media(prefers-reduced-motion:reduce){
+            *,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+            html{scroll-behavior:auto}
+            #hero-parallax { transform: none !important; }
+        }
+
+        /* READING PROGRESS */
+        #reading-progress {
+            position: fixed; top: 0; left: 0; height: 3px;
+            width: 0;
+            background: linear-gradient(90deg, #4487bf, #56c2c1);
+            z-index: 10000;
+            transition: width 0.1s linear;
+        }
+
+        /* URGENCY BAR */
+        #urgency-bar { background: var(--charcoal-mid); padding: 10px 32px; text-align: center; position: relative; z-index: 99; }
+        #urgency-bar .urgency-inner { color: #fff; font-size: .82rem; font-weight: 500; margin: 0; display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
+        #urgency-bar a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+        #urgency-bar button { background: none; border: none; color: rgba(255,255,255,.8); cursor: pointer; font-size: 1rem; padding: 0 0 0 8px; line-height: 1; transition: opacity .2s; }
+        #urgency-bar button:hover { opacity: .7; }
+
+        /* NAV */
+        #header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250,247,242,0.0); transition: background 0.3s, box-shadow 0.3s; overflow: visible; }
+        #header.scrolled { background: rgba(250,247,242,0.96); backdrop-filter: blur(12px); box-shadow: 0 4px 28px rgba(28,36,32,.08); }
+        .nav-inner { max-width: 1280px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 72px; }
+        .nav-logo { display: flex; align-items: center; gap: 10px; }
+        .nav-logo-mark { width: 36px; height: 36px; background: var(--sage); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .nav-logo-mark svg { width: 18px; height: 18px; }
+        .nav-logo-text { font-family: var(--display); font-size: 22px; font-weight: 600; letter-spacing: .02em; color: var(--white); transition: color .3s; text-shadow: 0 1px 4px rgba(0,0,0,.3); }
+        #header.scrolled .nav-logo-text { color: var(--charcoal); text-shadow: none; }
+        .nav-logo-text span { color: var(--gold-light); }
+        #header.scrolled .nav-logo-text span { color: var(--gold); }
+        .nav-links { display:flex; align-items:center; gap:28px; list-style:none; }
+        .nav-links a { font-size: .82rem; font-weight: 500; color: rgba(255,255,255,.8); letter-spacing: .04em; text-transform: uppercase; transition: color .2s; position: relative; }
+        .nav-links a::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:var(--gold-light); transition: width .3s var(--ease); }
+        .nav-links a:hover::after { width:100%; }
+        #header.scrolled .nav-links a { color: var(--charcoal-mid); }
+        #header.scrolled .nav-links a:hover { color: var(--sage); }
+        #header.scrolled .nav-links a::after { background: var(--sage); }
+        #header .nav-phone { display: none; align-items: center; gap: 7px; font-size: .78rem; font-weight: 600; color: var(--sage); padding: 8px 14px; border-radius: 100px; border: 1.5px solid rgba(61,90,71,.2); transition: all .2s; text-transform: none; white-space: nowrap; }
+        #header .nav-phone:hover { background: var(--sage-pale); }
+        #header.scrolled .nav-phone { display: flex; }
+        .btn-nav { background-image: linear-gradient(135deg, #4487bf 0%, #56c2c1 100%); color: #fff; padding: 10px 22px; border-radius: var(--radius); font-size: .82rem; font-weight: 600; letter-spacing: .04em; text-transform: none; box-shadow: 0 4px 16px rgba(68,135,191,.3); transition: background 0.25s, transform 0.25s, box-shadow 0.25s; white-space: nowrap; }
+        .btn-nav:hover { background: var(--charcoal); background-image: none; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(28,36,32,.2); }
+        #hamburger { display:none; background:none; border:none; cursor:pointer; color:rgba(255,255,255,.9); font-size:1.6rem; padding:4px 8px; line-height:1; }
+        #header.scrolled #hamburger { color: var(--charcoal); }
+        #mobile-menu { display:block; max-height:0; overflow:hidden; opacity:0; position:absolute; top:72px; left:0; right:0; background: var(--cream); padding: 0 24px; box-shadow: 0 8px 32px rgba(28,36,32,.1); border-top: 2px solid var(--sage); transition: max-height .35s ease, opacity .25s ease, padding .35s ease; }
+        #mobile-menu.open { max-height:480px; opacity:1; padding:16px 24px 28px; }
+        #mobile-menu a { display:block; padding:13px 0; font-weight:500; color:var(--charcoal); border-bottom:1px solid rgba(28,36,32,.06); font-size:.95rem; letter-spacing:.03em; text-transform:uppercase; }
+        #mobile-menu .btn-nav { display:block; margin-top:16px; text-align:center; padding:15px 24px; font-size:1rem; border-bottom:none; text-transform:none; border-radius:var(--radius); }
+        @media(max-width:900px){ .nav-links{display:none} #hamburger{display:block} .nav-phone{display:none !important} }
+
+        /* HERO */
+        #hero { position: relative; min-height: 90vh; display: flex; align-items: center; overflow: hidden; }
+        .hero-bg { position: absolute; inset: 0; z-index: 0; background-color: var(--charcoal); }
+        .hero-bg img { width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block; }
+        .hero-bg::after { content:''; position:absolute; inset:0; background: linear-gradient(105deg, rgba(13,30,46,.88) 0%, rgba(13,30,46,.72) 38%, rgba(13,30,46,.38) 62%, rgba(13,30,46,.08) 100%); }
+        .hero-grid { position:relative; z-index:2; max-width:1280px; margin:0 auto; padding:180px 40px 100px; width:100%; display:grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; }
+        .hero-left { max-width: 580px; }
+        .hero-eyebrow { display:inline-flex; align-items:center; gap:10px; color: rgba(255,255,255,.6); font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; margin-bottom:20px; }
+        .hero-eyebrow::before { content:''; display:inline-block; width:20px; height:1.5px; background:var(--gold-light); border-radius:2px; }
+        .hero-social-proof { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:22px; }
+        .hero-stars { color: #FFD700; font-size:.92rem; letter-spacing:1px; display:inline-flex; align-items:center; gap:2px; }
+        .hero-rating-num { font-size:.82rem; font-weight:700; color:#fff; }
+        .hero-rating-sep { color:rgba(255,255,255,.25); font-size:.8rem; }
+        .hero-rating-count { font-size:.78rem; color:rgba(255,255,255,.6); font-weight:500; }
+        .hero-rating-count a { color:inherit; text-decoration:underline; }
+        .hero-rating-local { font-size:.78rem; color:rgba(255,255,255,.4); }
+        #hero h1 { font-family: var(--display); font-size: clamp(2.8rem,5.2vw,4.6rem); font-weight: 300; color: #fff; line-height: 1.1; margin-bottom: 20px; }
+        #hero h1 em { font-style:italic; font-weight:400; display:block; color: var(--gold-light); }
+        .hero-sub { color: rgba(255,255,255,.85); font-size: clamp(.9rem,1.3vw,1.02rem); line-height: 1.8; max-width: 460px; margin-bottom: 28px; font-weight: 300; }
+        .hero-price-anchor { display:inline-flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:30px; padding:10px 18px; background:rgba(255,255,255,.09); border:1px solid rgba(255,255,255,.15); border-radius:100px; width:fit-content; cursor: pointer; transition: all .2s; color: rgba(255,255,255,.7); }
+        .hero-price-anchor:hover { background:rgba(255,255,255,.15); }
+        .hero-price-anchor span { font-size:.75rem; font-weight:400; display:flex; align-items:center; gap:5px; }
+        .hero-price-anchor span i { color:var(--gold-light); font-size:.7rem; }
+        .hero-price-anchor strong { color:rgba(255,255,255,.9); font-weight:700; }
+        .hero-price-anchor small { font-size:.65rem; color:rgba(255,255,255,.45); font-weight:300; }
+        .hero-price-dot { color:rgba(255,255,255,.2); font-size:.7rem; }
+        .hero-cta-wrap { display:flex; flex-direction:column; gap:12px; align-items:flex-start; }
+        .btn-hero { display:inline-flex; align-items:center; gap:11px; background-image: linear-gradient(135deg, #4487bf 0%, #56c2c1 100%); color:#fff; padding:16px 36px; border-radius:var(--radius); font-weight:600; font-size:.95rem; box-shadow:0 8px 28px rgba(68,135,191,.35); transition: all .3s var(--ease); }
+        .btn-hero:hover { background:var(--charcoal); background-image: none; transform:translateY(-2px); box-shadow:0 14px 36px rgba(28,36,32,.3); }
+        .hero-reply { font-size:.76rem; color:rgba(255,255,255,.55); font-weight:300; }
+        .hero-reply strong { color:rgba(255,255,255,.8); font-weight:500; }
+        .hero-phone { font-size:.76rem; color:rgba(255,255,255,.55); transition:color .2s; }
+        .hero-phone:hover { color:rgba(255,255,255,.85); }
+        .hero-pricing-link { display:inline-flex; align-items:center; gap:6px; font-size:.73rem; color: rgba(255,255,255,.7); font-weight:500; text-decoration: underline; text-underline-offset: 4px; transition:color .2s; margin-top:2px; }
+        .hero-pricing-link:hover { color: rgba(255,255,255,.9); }
+        .hero-payment-note { font-size: .68rem; color: rgba(255,255,255,.35); margin-top: 4px; display: flex; align-items: center; gap: 6px; }
+        .guarantee-payment-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 4px; }
+        .guarantee-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(13,30,46,.85); backdrop-filter: blur(8px); padding: 6px 14px; border-radius: 100px; font-size: .68rem; font-weight: 600; color: var(--gold-light); border: 1px solid rgba(255,255,255,.2); pointer-events: none; white-space: nowrap; margin-bottom: 0; }
+        .guarantee-badge i { color: var(--gold); }
+        .hero-right-photo { display:flex; align-items:flex-end; justify-content:flex-end; position:relative; z-index:2; }
+        .hero-portrait { width:100%; max-width:420px; border-radius:var(--radius-lg) var(--radius-lg) 0 0; object-fit:cover; object-position:top center; filter:drop-shadow(0 24px 48px rgba(0,0,0,.45)); }
+        .hero-scroll { position:absolute; bottom:30px; left:50%; transform:translateX(-50%); z-index:3; color:rgba(255,255,255,.3); font-size:1rem; animation:bounce 2.2s ease 2s 4; cursor:pointer; background: none; border: none; }
+        @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+        @media(max-width:900px){
+            .hero-grid{grid-template-columns:1fr; padding:150px 24px 80px;}
+            .hero-bg::after{background:linear-gradient(to bottom,rgba(13,30,46,.92) 0%,rgba(13,30,46,.7) 60%,rgba(13,30,46,.45) 100%);}
+            .btn-hero{width:100%;justify-content:center;}
+            #hero h1{font-size:clamp(2.4rem,7.5vw,3.2rem);}
+            .hero-right-photo{display:none;}
+            .guarantee-payment-row { justify-content: center; }
+            #cta-final { clip-path: none !important; }
+            .hero-scroll { bottom: 60px; }
+        }
+
+        /* CTA TEXT SWITCH MOBILE */
+        .cta-text-mobile { display: none; }
+        @media (max-width: 768px) {
+            .cta-text-desktop { display: none; }
+            .cta-text-mobile { display: inline; }
+        }
+
+        /* TRUST BAR */
+        #trust-bar { background: var(--charcoal); padding: 0 40px; }
+        .trust-bar-grid { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid rgba(255,255,255,.06); }
+        .tb-col { padding:40px 36px; border-right:1px solid rgba(255,255,255,.06); }
+        .tb-col:last-child { border-right:none; }
+        .tb-icon-wrap { width:42px; height:42px; border-radius:10px; background:rgba(255,255,255,.06); display:flex; align-items:center; justify-content:center; margin-bottom:16px; }
+        .tb-icon-wrap i { color:var(--gold-light); font-size:1rem; }
+        .tb-title { font-family:var(--display); font-size:1.15rem; font-weight:500; color:#fff; margin-bottom:8px; line-height:1.25; }
+        .tb-desc { font-size:.82rem; font-weight:300; color:rgba(255,255,255,.65); line-height:1.75; }
+        @media(max-width:860px){
+            #trust-bar{padding:0 24px;}
+            .trust-bar-grid{grid-template-columns:1fr 1fr;}
+            .tb-col{border-right:none;border-bottom:1px solid rgba(255,255,255,.06);padding:28px 0;}
+            .tb-col:last-child{border-bottom:none;}
+        }
+        @media(max-width:500px){
+            .trust-bar-grid{grid-template-columns:1fr;}
+        }
+
+        /* COMMON SECTION */
+        .container { max-width:1280px; margin:0 auto; }
+        .sec { padding:88px 40px; }
+        .sec-alt { background:var(--cream-dark); }
+        .sec-dark { background:var(--charcoal); }
+        .sec-tag { display:inline-flex; align-items:center; gap:8px; font-size:.72rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+        .sec-tag::before { content:''; width:24px; height:1px; background:var(--gold); }
+        .sec-tag.c { justify-content:center; }
+        .sec-tag.c::before,.sec-tag.c::after { content:''; width:24px; height:1px; background:var(--gold); }
+        .sec-title { font-family:var(--display); font-size:clamp(2rem,3.8vw,3.2rem); font-weight:300; color:var(--charcoal); margin-bottom:14px; line-height:1.15; }
+        .sec-title em { font-style:italic; color:var(--sage); font-weight:700; }
+        .sec-title.light { color:var(--cream); }
+        .sec-title.light em { color:var(--sage-light); }
+        .sec-sub { color:var(--charcoal-mid); font-size:1rem; line-height:1.75; max-width:600px; font-weight:300; }
+        .sec-sub.c { margin:0 auto; text-align:center; }
+        .sec-sub.light { color:rgba(250,247,242,.7); }
+        .sec-line { width:36px; height:2px; background:var(--gold); border-radius:2px; margin:20px 0; }
+        .sec-line.c { margin:20px auto; }
+
+        /* FOUNDERS */
+        .founders-grid { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1.3fr; gap:72px; align-items:center; }
+        .founders-photo-wrap { position:relative; border-radius:var(--radius-lg); overflow:hidden; box-shadow:0 24px 72px rgba(28,36,32,.14); }
+        .founders-photo-wrap img { width:100%; display:block; border-radius:var(--radius-lg); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+        body.rr .founders-photo-wrap img { opacity:0; transform:scale(1.03); }
+        body.rr .founders-photo-wrap.photo-vis img { opacity:1; transform:scale(1); }
+        .founders-photo-badge { position:absolute; bottom:20px; left:50%; transform:translateX(-50%); background:var(--white); border-radius:var(--radius-lg); padding:12px 20px; white-space:nowrap; box-shadow:0 8px 32px rgba(28,36,32,.15); text-align:center; max-width:90%; overflow: hidden; text-overflow: ellipsis; }
+        .founders-photo-badge strong { display:block; font-size:14px; font-weight:600; color:var(--charcoal); }
+        .founders-photo-badge span { font-size:11px; color:var(--warm-gray); letter-spacing:.04em; }
+        .founders-quote { font-family:var(--display); font-size:clamp(1.6rem,2.8vw,2.4rem); font-weight:300; color:var(--charcoal); line-height:1.25; margin-bottom:24px; }
+        .founders-quote em { font-style:italic; color:var(--sage); font-weight:600; }
+        .founders-text { font-size:.9rem; color:var(--charcoal-mid); line-height:1.85; margin-bottom:14px; font-weight:300; }
+        .founders-creds { display:flex; flex-direction:column; gap:8px; margin:24px 0 28px; }
+        .f-cred { display:inline-flex; align-items:center; gap:8px; font-size:.8rem; font-weight:500; padding:7px 14px; border-radius:100px; width:fit-content; }
+        .f-cred.green { background:rgba(68,135,191,.1); color:var(--sage); }
+        .f-cred.blue { background:rgba(61,90,71,.07); color:var(--charcoal-mid); border:1px solid rgba(61,90,71,.12); }
+        .f-cred i { font-size:.78rem; }
+        .lalesca-human-line { font-family: var(--display); font-size: .92rem; font-style: italic; color: var(--sage); line-height: 1.55; padding: 10px 16px; border-left: 2px solid var(--sage); margin: 4px 0 4px; background: rgba(68,135,191,.05); border-radius: 0 var(--radius) var(--radius) 0; }
+        .local-impact-line { font-size: .78rem; color: var(--warm-gray); display: flex; align-items: center; gap: 6px; margin: 8px 0 16px; font-style: italic; }
+        .stat-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:0; margin:28px 0 32px; border:1px solid rgba(61,90,71,.1); border-radius:var(--radius-lg); overflow:hidden; background:var(--cream-dark); }
+        @media(max-width:400px){ .stat-strip { grid-template-columns:1fr; } }
+        .stat-item { text-align:center; padding:20px 12px; border-right:1px solid rgba(61,90,71,.1); position:relative; }
+        .stat-item:last-child { border-right:none; }
+        .stat-item::before { content:''; display:block; height:2px; width:0; background: linear-gradient(90deg, var(--sage), var(--sage-light)); border-radius:2px; margin:0 auto 6px; transition:width .55s var(--ease); }
+        .stat-item.stat-underline::before { width:36px; }
+        .stat-num { font-family:var(--body); font-size:1.8rem; font-weight:800; color:var(--charcoal); line-height:1; }
+        .stat-stars { font-size:.75rem; letter-spacing:2px; color:var(--gold); margin:4px 0 2px; display:block; opacity:0; transform:scale(.7); transition:opacity .5s var(--ease),transform .5s var(--ease); }
+        .stat-stars.stars-vis { opacity:1; transform:scale(1); }
+        .stat-label { font-size:.75rem; color:var(--warm-gray); font-weight:400; margin-top:4px; }
+        .founders-ctas { display:flex; flex-wrap:wrap; gap:12px; }
+        .btn-sage { display:inline-flex; align-items:center; gap:9px; background-image: linear-gradient(135deg, #4487bf 0%, #56c2c1 100%); color:#fff; padding:13px 26px; border-radius:var(--radius); font-weight:600; font-size:.88rem; box-shadow:0 6px 20px rgba(61,90,71,.28); transition:all .28s var(--ease); }
+        .btn-sage:hover { background:var(--charcoal); background-image: none; transform:translateY(-1px); }
+        .btn-sage-outline { display:inline-flex; align-items:center; gap:9px; background:transparent; color:var(--sage); padding:12px 22px; border-radius:var(--radius); border:1.5px solid var(--sage); font-weight:600; font-size:.86rem; transition:all .28s var(--ease); }
+        .btn-sage-outline:hover { background:var(--sage); color:#fff; }
+        @media(max-width:900px){ .founders-grid{grid-template-columns:1fr;gap:40px;} }
+
+        /* WHY WE'RE DIFFERENT */
+        .diff-grid { display: flex; flex-direction: column; gap: 20px; max-width: 700px; margin: 0 auto; }
+        .diff-item { display: flex; align-items: center; gap: 16px; padding: 16px 24px; background: var(--white); border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.04); transition: transform .2s; }
+        .diff-item:hover { transform: translateY(-2px); }
+        .diff-icon { font-size: 1.2rem; color: var(--warm-gray); width: 32px; text-align: center; }
+        .diff-evercare { color: var(--sage); }
+        .diff-arrow { color: var(--gold); font-weight: 600; }
+        .diff-text strong { display: block; font-size: .85rem; }
+        @media(max-width:600px){
+            .diff-item { flex-wrap: wrap; gap: 8px; }
+            .diff-arrow { display: none; }
+        }
+
+        /* SERVICES PORTALS */
+        .portal-grid { display:grid; grid-template-columns:1fr 1fr; gap:3px; margin-top:48px; }
+        .portal { position:relative; display:block; overflow:hidden; min-height:520px; }
+        .portal-bg { position:absolute; inset:0; background:var(--charcoal); }
+        .portal-bg img { width:100%; height:100%; object-fit:cover; transition:transform .8s var(--ease); }
+        .portal:hover .portal-bg img { transform:scale(1.04); }
+        .portal::after { content:''; position:absolute; inset:0; background:linear-gradient(to top, rgba(28,36,32,.92) 0%, rgba(28,36,32,.3) 55%, transparent 100%); transition:background .4s; }
+        .portal:hover::after { background:linear-gradient(to top, rgba(28,36,32,.96) 0%, rgba(28,36,32,.4) 55%, transparent 100%); }
+        .portal-body { position:relative; z-index:2; padding:44px 44px 44px; display:flex; flex-direction:column; justify-content:flex-end; height:100%; color:#fff; }
+        .portal-tag { display:inline-flex; align-items:center; gap:7px; font-size:.7rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.6); margin-bottom:16px; padding:5px 12px; border:1px solid rgba(255,255,255,.2); width:fit-content; transition:background .3s, border-color .3s; }
+        .portal:hover .portal-tag { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.35); }
+        .portal-emotional { font-family:var(--display); font-size:clamp(1.6rem,3vw,2.6rem); font-weight:300; line-height:1.15; margin-bottom:14px; }
+        .portal-emotional em { font-style:italic; color:var(--gold-light); font-weight:600; }
+        .portal-body p { font-size:.88rem; font-weight:300; line-height:1.65; color:rgba(255,255,255,.7); max-width:340px; margin-bottom:20px; opacity:1; transform:none; }
+        .portal-pills { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:28px; }
+        .portal-pill { font-size:.7rem; font-weight:400; color:rgba(255,255,255,.6); padding:4px 10px; background:rgba(255,255,255,.09); border-radius:2px; }
+        .portal-link { display:inline-flex; align-items:center; gap:8px; font-size:.82rem; font-weight:600; color:#fff; letter-spacing:.05em; text-transform:uppercase; padding:11px 22px; border:1.5px solid rgba(255,255,255,.35); transition:all .28s var(--ease); width:fit-content; }
+        .portal-link:hover, .portal:hover .portal-link { background:#fff; color:var(--charcoal); border-color:#fff; }
+        .portal-badge { position:absolute; top:20px; right:20px; z-index:3; color:#fff; padding:6px 14px; border-radius:100px; font-size:.7rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; }
+        .portal-badge.clean { background: #4487bf; box-shadow:0 4px 12px rgba(68,135,191,.4); }
+        .portal-badge.care { background: #6B8E23; box-shadow:0 4px 12px rgba(107,142,35,.4); }
+        .care-security-strip { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px; padding:12px 20px; background: rgba(0,0,0,.4); position:absolute; bottom:0; left:0; right:0; z-index:3; }
+        .care-sec-item { display:flex; align-items:center; gap:6px; font-size:.72rem; font-weight:600; color:rgba(255,255,255,.85); white-space:nowrap; }
+        .care-sec-item i { font-size:.75rem; color:var(--gold-light); }
+        .care-sec-dot { width:4px; height:4px; border-radius:50%; background:rgba(255,255,255,.3); }
+
+        /* CROSS-SELL */
+        .cross-sell { margin-top:4px; background:var(--charcoal-mid); border-radius:0 0 var(--radius-lg) var(--radius-lg); }
+        .cross-inner { max-width:900px; margin:0 auto; padding:20px 32px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+        .cross-text { display:flex; align-items:center; gap:12px; font-size:.85rem; color:rgba(250,247,242,.65); font-weight:300; }
+        .cross-text i { color:var(--gold-light); font-size:1rem; flex-shrink:0; }
+        .cross-text strong { color:rgba(250,247,242,.85); font-weight:600; }
+        .cross-cta { display:inline-flex; align-items:center; gap:8px; background:rgba(196,146,58,.15); border:1.5px solid rgba(196,146,58,.3); color:var(--gold-light); padding:10px 20px; border-radius:var(--radius); font-size:.82rem; font-weight:600; white-space:nowrap; transition:all .25s; }
+        .cross-cta:hover { background:var(--gold); color:#fff; border-color:var(--gold); }
+
+        /* HOW IT WORKS */
+        .expect-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; margin-top:56px; position:relative; }
+        .expect-strip::before { content:''; position:absolute; top:36px; left:calc(16.67% + 36px); right:calc(16.67% + 36px); height:1px; background:linear-gradient(to right, var(--sage-pale), var(--sage), var(--sage-pale)); z-index:0; }
+        .expect-step { text-align:center; padding:44px 36px; position:relative; z-index:1; }
+        .expect-num { width:72px; height:72px; border-radius:50%; background-image: linear-gradient(135deg, #4487bf 0%, #56c2c1 100%); color:#fff; display:flex; align-items:center; justify-content:center; margin:0 auto 24px; font-family:var(--display); font-size:1.8rem; font-weight:300; box-shadow:0 8px 24px rgba(61,90,71,.25); transition:transform .3s var(--ease), box-shadow .3s var(--ease); }
+        .expect-step:hover .expect-num { transform:translateY(-4px); box-shadow:0 16px 40px rgba(61,90,71,.3); }
+        .expect-step h3 { font-family:var(--body); font-size:1.2rem; font-weight:700; color:var(--charcoal); margin-bottom:10px; }
+        .expect-step p { font-size:.88rem; font-weight:300; color:var(--warm-gray); line-height:1.7; max-width:220px; margin:0 auto 10px; }
+        .expect-micro { font-size:.72rem; font-weight:600; color:var(--sage); letter-spacing:.04em; display:flex; align-items:center; justify-content:center; gap:5px; }
+        .expect-micro i { font-size:.6rem; }
+        @media(max-width:800px){ .expect-strip{grid-template-columns:1fr;} .expect-strip::before{display:none;} }
+
+        /* TESTIMONIALS */
+        .testi-featured { border:1px solid rgba(250,247,242,.12); border-radius:var(--radius-lg); padding:36px 40px; background:rgba(255,255,255,.08); margin-bottom:28px; transition:opacity .7s var(--ease), transform .7s var(--ease); }
+        body.rr .testi-featured { opacity:0; transform:translateX(-24px); }
+        body.rr .testi-featured.testi-vis { opacity:1; transform:none; }
+        .testi-featured-inner { display:flex; align-items:flex-start; gap:28px; }
+        .testi-featured-avatar { flex-shrink:0; width:72px; height:72px; border-radius:50%; overflow:hidden; border:2.5px solid rgba(196,146,58,.4); box-shadow:0 0 0 4px rgba(68,135,191,.12); }
+        .testi-featured-avatar img { width:100%; height:100%; object-fit:cover; }
+        .testi-avatar-placeholder { width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-family:var(--display); font-size:1.6rem; font-weight:300; color:rgba(255,255,255,.5); background:var(--charcoal-mid); }
+        .testi-featured-body { flex:1; }
+        .testi-stars { color:#f0c040; font-size:.9rem; letter-spacing:2px; margin-bottom:12px; display:flex; align-items:center; gap:2px; }
+        .testi-stars-lg { color:#f0c040; font-size:1rem; letter-spacing:3px; margin-bottom:16px; display:flex; align-items:center; gap:2px; }
+        .testi-featured blockquote { font-family:var(--display); font-size:clamp(1rem,1.8vw,1.25rem); font-weight:300; font-style:italic; color:rgba(250,247,242,.9); line-height:1.65; margin-bottom:16px; }
+        .testi-featured cite { font-size:.82rem; font-style:normal; color:rgba(250,247,242,.6); }
+        .testi-featured cite strong { color:rgba(250,247,242,.8); font-weight:600; }
+        .testi-trio { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+        @media(max-width:900px){ .testi-trio{grid-template-columns:1fr 1fr;} }
+        @media(max-width:600px){ .testi-trio{grid-template-columns:1fr;} }
+        .testi-card { background:rgba(255,255,255,.08); border:1px solid rgba(250,247,242,.1); border-radius:var(--radius-lg); padding:28px; transition:border-color .3s, background .3s; }
+        .testi-card:hover { border-color:rgba(196,146,58,.3); background:rgba(255,255,255,.12); }
+        .testi-top { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+        .testi-avatar { width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:var(--display); font-size:1rem; color:#fff; flex-shrink:0; font-weight:500; }
+        .testi-info strong { display:block; font-size:.88rem; font-weight:600; color:var(--cream); }
+        .testi-info span { font-size:.75rem; color:rgba(250,247,242,.5); display:flex; align-items:center; gap:4px; }
+        .testi-card blockquote { font-family:var(--body); font-style:italic; font-size:.92rem; font-weight:400; color:rgba(255,255,255,.9); line-height:1.65; margin-bottom:14px; }
+        .testi-badge { font-size:.72rem; color:rgba(250,247,242,.45); display:flex; align-items:center; gap:5px; }
+
+        /* FEATURED SERVICES */
+        .featured-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:48px; }
+        .featured-card { background:var(--white); border-radius:var(--radius-lg); overflow:hidden; border:1px solid rgba(61,90,71,.08); transition:all .3s var(--ease); }
+        .featured-card:hover { transform:translateY(-6px); box-shadow:0 20px 60px rgba(28,36,32,.1); border-color:var(--sage); }
+        .featured-card-img { height:150px; overflow:hidden; background:var(--sage-pale); position:relative; }
+        .featured-card-img img { width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
+        .featured-card:hover .featured-card-img img { transform:scale(1.06); }
+        .fc-img-ph { width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-size:2rem; background:var(--sage-pale); color:var(--sage); }
+        .featured-card-body { padding:22px; }
+        .fc-label { font-size:.68rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--sage); margin-bottom:6px; }
+        .fc-title { font-family:var(--body); font-size:1.05rem; font-weight:700; color:var(--charcoal); margin-bottom:8px; line-height:1.2; }
+        .fc-desc { font-size:.8rem; font-weight:300; color:var(--warm-gray); line-height:1.55; margin-bottom:14px; }
+        .fc-link { font-size:.78rem; font-weight:600; color:var(--sage); display:flex; align-items:center; gap:4px; transition:gap .25s; }
+        .featured-card:hover .fc-link { gap:8px; }
+        @media(max-width:900px){ .featured-grid{grid-template-columns:repeat(2,1fr);} }
+        @media(max-width:500px){ .featured-grid{grid-template-columns:1fr;} }
+
+        /* TRUST SCORE */
+        .trust-score-section { background: var(--charcoal); padding: 60px 40px; }
+        .trust-score-circle { display: inline-block; }
+        .cancel-badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border: 1px solid rgba(255,255,255,.2); border-radius: 100px; color: rgba(255,255,255,.85); font-weight: 600; }
+        .cancel-badge i { color: var(--gold); }
+
+        /* FAQ */
+        .trust-quote-wrap { position:relative; padding:0 20px; text-align:center; margin-bottom:56px; }
+        .trust-quote-mark { font-family:var(--body); font-size:clamp(5rem,10vw,8rem); line-height:.7; color:rgba(196,146,58,.12); margin-bottom:-20px; display:block; font-style:italic; user-select:none; }
+        .trust-quote-line1 { font-family:var(--body); font-size:clamp(1.1rem,2.4vw,1.7rem); color:rgba(255,255,255,.55); line-height:1.4; font-style:italic; font-weight:400; margin-bottom:8px; }
+        .trust-quote-line2 { font-family:var(--body); font-size:clamp(1.1rem,2.4vw,1.7rem); font-weight:700; line-height:1.4; color:var(--gold-light); margin-bottom:0; }
+        .trust-quote-rule { width:0; height:2px; background: linear-gradient(90deg, var(--sage), var(--sage-light)); border-radius:2px; margin:20px auto 0; transition:width 1s var(--ease); }
+        .trust-quote-wrap.quote-vis .trust-quote-rule { width:80px; }
+        .faq-tabs[role="tablist"] { display:flex; gap:8px; margin-bottom:28px; flex-wrap:wrap; justify-content:center; }
+        .faq-tab { padding:9px 22px; border-radius:100px; font-size:.8rem; font-weight:600; cursor:pointer; border:1.5px solid rgba(255,255,255,.15); color:rgba(255,255,255,.5); background:transparent; transition:all .25s; }
+        .faq-tab[aria-selected="true"] { background: var(--sage); color:#fff; border-color:var(--sage); }
+        .faq-panel { display:none; flex-direction:column; gap:10px; max-width:760px; margin:0 auto; }
+        .faq-panel[aria-hidden="false"] { display:flex; }
+        .faq-panel details { border:1.5px solid rgba(255,255,255,.1); border-radius:12px; overflow:hidden; background:rgba(255,255,255,.06); }
+        .faq-panel details summary { padding:16px 20px; font-weight:600; font-size:.88rem; color:rgba(255,255,255,.9); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; }
+        .faq-panel details summary::-webkit-details-marker { display:none; }
+        .faq-panel details summary i { font-size:.72rem; color:var(--gold-light); transition:transform .25s; flex-shrink:0; }
+        .faq-panel details[open] summary i { transform:rotate(180deg); }
+        .faq-body { overflow:hidden; max-height:0; transition:max-height .32s cubic-bezier(.4,0,.2,1), padding .32s ease; padding:0 20px; }
+        .faq-panel details[open] .faq-body { max-height:600px; padding:0 20px 16px; }
+        .faq-body div { font-size:.86rem; color:rgba(255,255,255,.8); line-height:1.78; padding-top:2px; font-weight:300; }
+        .faq-feedback { margin-top: 12px; font-size: .78rem; color: rgba(255,255,255,.5); display: flex; align-items: center; gap: 8px; }
+        .faq-feedback button { background: none; border: 1px solid rgba(255,255,255,.2); border-radius: 8px; color: #fff; padding: 4px 10px; cursor: pointer; transition: .2s; }
+        .faq-feedback button:hover { background: rgba(255,255,255,.1); }
+
+        /* CTA FINAL */
+        .cta-final-wrap { background:var(--charcoal); }
+        #cta-final { background:var(--sage); padding:100px 40px; text-align:center; position:relative; overflow:hidden; }
+        #cta-final::before { content:''; position:absolute; top:-200px; left:-200px; width:600px; height:600px; border-radius:50%; background:rgba(255,255,255,.04); }
+        #cta-final::after { content:''; position:absolute; bottom:-100px; right:-100px; width:400px; height:400px; border-radius:50%; background:rgba(196,146,58,.06); }
+        #cta-final h2 { font-family:var(--body); font-size:clamp(1.8rem,4vw,3rem); font-weight:800; color:#fff; margin-bottom:16px; line-height:1.2; position:relative; z-index:1; }
+        #cta-final h2 em { font-style:italic; color:var(--gold-light); font-weight:700; }
+        .cta-sub-text { font-size:1rem; font-weight:300; color:rgba(255,255,255,.72); margin-bottom:40px; max-width:480px; margin-left:auto; margin-right:auto; position:relative; z-index:1; }
+        .avail-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); border-radius:100px; padding:7px 18px; margin-bottom:32px; position:relative; z-index:1; }
+        .avail-dot { width:8px; height:8px; border-radius:50%; background:#4ade80; flex-shrink:0; animation:pulse-dot 2s ease infinite; }
+        @keyframes pulse-dot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(.85)}}
+        .avail-badge span { font-size:.82rem; font-weight:600; color:rgba(255,255,255,.85); }
+        .pulse-subtle { animation: pulse-shadow 2.5s ease infinite; }
+        @keyframes pulse-shadow { 0%,100% { box-shadow: 0 0 0 0 rgba(107,142,35,.4); } 50% { box-shadow: 0 0 0 8px rgba(107,142,35,0); } }
+        .cta-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-bottom:28px; position:relative; z-index:1; }
+        .cta-card { display:inline-flex; align-items:center; gap:10px; padding:16px 32px; border-radius:var(--radius); font-weight:700; font-size:.95rem; color:#fff; transition:all .28s var(--ease); box-shadow:0 6px 20px rgba(28,36,32,.2); }
+        .cta-card.cleaning-card { background: #4487bf; }
+        .cta-card.cleaning-card:hover { background:#0D1E2E; transform:translateY(-2px); }
+        .cta-card.care-card { background: #6B8E23; }
+        .cta-card.care-card:hover { background:#0D1E2E; transform:translateY(-2px); }
+        .cta-trust { display:flex; align-items:center; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:24px; position:relative; z-index:1; }
+        .cta-t { font-size:.78rem; color:rgba(255,255,255,.5); display:flex; align-items:center; gap:5px; }
+        .cta-t i { color:var(--gold-light); font-size:.7rem; }
+        .cta-sep { width:4px; height:4px; border-radius:50%; background:rgba(255,255,255,.2); }
+        @media(max-width:600px){ #cta-final{padding:80px 20px;} }
+
+        /* SERVICE AREAS STRIP */
+        .areas-strip { background:var(--cream-dark); padding:28px 40px; border-top:1px solid rgba(61,90,71,.08); }
+        .areas-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px 6px; justify-content:center; margin-bottom:10px; }
+        .area-label { font-size:.72rem; font-weight:700; color:var(--warm-gray); text-transform:uppercase; letter-spacing:.08em; white-space:nowrap; margin-right:4px; }
+        .area-chip { font-size:.78rem; color: #0D1E2E; font-weight:600; padding:4px 10px; border-radius:100px; background: #D6E9F5; border:1px solid rgba(61,90,71,.15); transition:all .2s; text-decoration:none; white-space:nowrap; }
+        .area-chip:hover { background:var(--sage); color:#fff; }
+        .area-chip.care-chip { background: #E8F5E9; color: #2E5A2E; }
+        .area-chip.care-chip:hover { background:var(--sage); color:#fff; }
+        .area-more { font-size:.78rem; font-weight:700; text-decoration:none; white-space:nowrap; }
+
+        /* BLOG TEASER */
+        .blog-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+        .blog-card { background:var(--white); border-radius:var(--radius-lg); overflow:hidden; text-decoration:none; display:block; box-shadow:0 2px 12px rgba(28,36,32,.06); border:1px solid rgba(28,36,32,.06); transition:transform .25s var(--ease), box-shadow .25s var(--ease); }
+        .blog-card:hover { transform:translateY(-5px); box-shadow:0 12px 32px rgba(28,36,32,.11); }
+        .blog-card-img { height:155px; overflow:hidden; background: linear-gradient(135deg, #2a3d32, #3D5A47); display:flex; align-items:center; justify-content:center; }
+        .blog-card-img i { font-size: 3rem; color: rgba(255,255,255,.3); }
+        .blog-card-body { padding:20px 22px; }
+        .blog-cat { font-size:.68rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--sage); }
+        .blog-card-title { font-family:var(--body); font-size:.95rem; color:var(--charcoal); font-weight:600; margin:8px 0 10px; line-height:1.35; }
+        .blog-card-excerpt { font-size:.8rem; color:var(--warm-gray); line-height:1.6; margin-bottom:12px; font-weight:300; }
+        .blog-card-link { font-size:.76rem; font-weight:600; color:var(--sage); }
+        @media(max-width:760px){ .blog-grid{grid-template-columns:1fr;} }
+
+        /* EXIT MODAL */
+        .exit-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.7); z-index: 20000; align-items: center; justify-content: center; }
+        .exit-modal-content { background: #fff; max-width: 400px; width: 90%; border-radius: 20px; padding: 32px; text-align: center; position: relative; }
+        .exit-modal-close { position: absolute; top: 12px; right: 16px; background: none; border: none; font-size: 1.4rem; cursor: pointer; color: #999; }
+        .exit-modal-content h3 { margin: 16px 0 8px; font-size: 1.2rem; }
+        .exit-modal-content p { font-size: .9rem; color: #666; margin-bottom: 20px; }
+        .exit-modal-fine { font-size: .7rem; color: #999; margin-top: 12px; }
+
+        /* FOOTER */
+        footer { background:var(--charcoal); padding:72px 40px 0; }
+        .footer-grid { max-width:1200px; margin:0 auto; display:grid; grid-template-columns:2fr 1fr 1fr 1fr 1fr; gap:48px; padding-bottom:56px; border-bottom:1px solid rgba(255,255,255,.07); }
+        .footer-brand p { font-size:.82rem; font-weight:300; color:rgba(250,247,242,.45); line-height:1.75; margin:14px 0 20px; max-width:280px; }
+        .footer-payment { font-size: .72rem; color: rgba(250,247,242,.35); margin-top: 6px; display: flex; align-items: center; gap: 5px; }
+        .footer-payment i { font-size: .65rem; }
+        .footer-socials { display:flex; gap:8px; }
+        .soc-btn { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,.06); display:flex; align-items:center; justify-content:center; transition:background .25s; }
+        .soc-btn:hover { background: linear-gradient(135deg, #4487bf, #56c2c1); }
+        .soc-btn i { font-size:.85rem; color:rgba(250,247,242,.65); }
+        .footer-col h4 { font-family:var(--body); font-size:.7rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--cream); margin-bottom:18px; }
+        .footer-col ul { list-style:none; display:flex; flex-direction:column; gap:9px; }
+        .footer-col a { font-size:.82rem; font-weight:300; color: rgba(250,247,242,.65); transition:color .2s; }
+        .footer-col a:hover { color:var(--cream); }
+        .footer-cta { border-top: 1px solid rgba(255,255,255,.07); padding: 32px 0; margin-top: 0; }
+        .footer-cta-inner { max-width: 1200px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; color: #fff; }
+        .footer-cta-inner p { font-size: .95rem; font-weight: 300; margin: 0; }
+        .footer-cta-inner > div { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+        .footer-cta-phone { font-size: 1.1rem; font-weight: 600; color: var(--cream); display: flex; align-items: center; gap: 6px; }
+        .footer-cta-phone:hover { color: var(--gold-light); }
+        .footer-cta-guarantee { font-size: .72rem; color: rgba(255,255,255,.45); margin-top: 8px; width: 100%; text-align: center; }
+        @media(max-width:768px){ .footer-cta-inner { flex-direction: column; text-align: center; } .footer-cta-inner > div { justify-content: center; } }
+        .footer-bottom { max-width:1200px; margin:0 auto; padding:24px 0 32px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+        .footer-bottom span { font-size:.78rem; color: rgba(250,247,242,.65); }
+        .footer-bottom div a { font-size:.78rem; color: rgba(250,247,242,.65); margin-left:20px; transition:color .2s; }
+        .footer-bottom div a:hover { color:rgba(250,247,242,.9); }
+        @media(max-width:900px){ .footer-grid{grid-template-columns:1fr 1fr;gap:32px;} }
+        @media(max-width:600px){ footer{padding:56px 20px 0;} .footer-grid{grid-template-columns:1fr;} .footer-bottom{flex-direction:column;align-items:flex-start;gap:8px;} }
+
+        /* CONTACT WIDGET */
+        #contact-widget { position:fixed; bottom:24px; right:24px; z-index:8000; }
+        body.has-sticky-cta #contact-widget { bottom: calc(24px + 80px + env(safe-area-inset-bottom, 0px)); }
+        #widget-panel { background:var(--white); border-radius:var(--radius-lg); box-shadow:0 16px 48px rgba(28,36,32,.18); overflow:hidden; max-height:0; opacity:0; transition:max-height .35s var(--ease), opacity .25s; margin-bottom:10px; min-width:240px; }
+        #widget-panel.open { max-height:300px; opacity:1; }
+        .widget-item { display:flex; align-items:center; gap:14px; padding:14px 18px; transition:background .2s; border-bottom:1px solid rgba(28,36,32,.06); }
+        .widget-item:last-child { border-bottom:none; }
+        .widget-item:hover { background:var(--cream); }
+        .widget-icon { width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+        .widget-icon.sms { background: linear-gradient(135deg, #4487bf, #56c2c1); }
+        .widget-icon.phone { background:var(--charcoal); }
+        .widget-icon.email { background:var(--gold); }
+        .widget-icon i { font-size:.85rem; color:#fff; }
+        .widget-text strong { display:block; font-size:.85rem; font-weight:600; color:var(--charcoal); }
+        .widget-text span { font-size:.75rem; color:var(--warm-gray); font-weight:300; }
+        #widget-toggle { width:52px; height:52px; border-radius:50%; background: linear-gradient(135deg, #4487bf 0%, #56c2c1 100%); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 24px rgba(61,90,71,.35); transition:all .25s; margin-left:auto; }
+        #widget-toggle i { font-size:1.2rem; color:#fff; }
+        #widget-toggle:hover { background:var(--charcoal); transform:scale(1.05); background-image: none; }
+
+        /* STICKY MOBILE CTA */
+        @media(max-width:768px){
+            #sticky-mobile-cta { display:flex !important; position:fixed; bottom:0; left:0; right:0; z-index:7000; background:var(--charcoal); padding:12px 16px; gap:10px; box-shadow:0 -4px 20px rgba(28,36,32,.2); padding-bottom:calc(12px + env(safe-area-inset-bottom,0px)); transform:translateY(100%); transition:transform .35s var(--ease); }
+            #sticky-mobile-cta.visible { transform:translateY(0); }
+            #sticky-mobile-cta a { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; padding:14px 12px; border-radius:var(--radius); font-weight:700; font-size:.84rem; text-decoration:none; min-height:50px; color:#fff; }
+            .smc-clean { background: #4487bf; }
+            .smc-care { background: #6B8E23; color:#fff; }
+            body.has-sticky-cta footer { padding-bottom:calc(80px + env(safe-area-inset-bottom,0px)); }
+        }
+
+        .lift-hover { transition:transform .25s var(--ease), box-shadow .25s var(--ease); }
+        .lift-hover:hover { transform:translateY(-2px); box-shadow:0 12px 32px rgba(28,36,32,.15); }
+
+        @media(max-width:600px){
+            .sec{padding:60px 20px;}
+            .nav-inner{padding:0 20px;}
+            #urgency-bar{padding:8px 16px;}
+            #urgency-bar .urgency-inner{font-size:.76rem;gap:6px;flex-wrap:wrap;justify-content:center;}
+        }
+
+        /* A DAY WITH EVERCARE */
+        #day-section { background: var(--charcoal); color: var(--cream); }
+        #day-section .container { max-width: 1280px; margin: 0 auto; padding: 88px 40px; }
+        .day-header { text-align: center; margin-bottom: 40px; }
+        .day-legend { display: flex; gap: 30px; justify-content: center; margin: 24px 0 40px; font-size: .85rem; font-weight: 500; color: rgba(255,255,255,.6); }
+        .day-leg { display: flex; align-items: center; gap: 8px; }
+        .day-leg-dot { width: 10px; height: 10px; border-radius: 50%; }
+        .day-leg-dot.lc { background: #4487bf; }
+        .day-leg-dot.la { background: #6B8E23; }
+        .day-timeline { max-width: 700px; margin: 0 auto; position: relative; display: flex; flex-direction: column; gap: 28px; }
+        .day-timeline::before { content: ''; position: absolute; left: 14px; top: 10px; bottom: 10px; width: 2px; background: rgba(255,255,255,.15); z-index: 0; }
+        .day-entry { position: relative; display: flex; gap: 26px; }
+        .day-dot { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--charcoal); border: 2px solid rgba(255,255,255,.25); position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; }
+        .d-cleaning .day-dot { border-color: #4487bf; }
+        .d-care .day-dot { border-color: #6B8E23; }
+        .day-card { flex: 1; background: rgba(255,255,255,.06); border-radius: var(--radius-lg); padding: 18px 24px; }
+        .day-type { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; color: rgba(255,255,255,.5); }
+        .day-time { font-size: .78rem; font-weight: 600; color: var(--gold-light); margin-bottom: 4px; }
+        .day-card-title { font-size: 1rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
+        .day-detail { font-size: .85rem; color: rgba(255,255,255,.55); line-height: 1.5; }
+        .day-footer-note { text-align: center; margin-top: 40px; font-size: .85rem; color: rgba(255,255,255,.4); line-height: 1.6; }
+        .day-footer-note strong { color: rgba(255,255,255,.7); display: block; margin-bottom: 4px; }
+        @media(max-width: 600px){ #day-section .container { padding: 60px 20px; } }
+    </style>
+</head>
+<body class="rr">
+    <a href="#hero-h1" class="sr-only" id="skip-link">Skip to main content</a>
+
+    <!-- READING PROGRESS BAR -->
+    <div id="reading-progress"></div>
+
+    <!-- URGENCY BAR -->
+    <div id="urgency-bar">
+        <div class="urgency-inner">
+            <i class="fa-solid fa-leaf" style="color:var(--gold-light);font-size:.78rem"></i>
+            <span id="urgency-text">🔥 3–4 slots open this week in Worcester — text now to claim yours.</span>
+            <a href="#" class="sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="urgency_bar">Text us to get started →</a>
+            <button type="button" class="close-urgency" aria-label="Close">✕</button>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <header id="header">
+        <div class="nav-inner">
+            <a href="/" class="nav-logo">
+                <div class="nav-logo-mark"><svg viewBox="0 0 18 18" fill="none"><path d="M9 2C9 2 3 5.5 3 10.5C3 13.5 5.7 16 9 16C12.3 16 15 13.5 15 10.5C15 5.5 9 2 9 2Z" fill="white" fill-opacity=".9"/><path d="M9 7C9 7 6.5 9 6.5 11C6.5 12.4 7.6 13.5 9 13.5C10.4 13.5 11.5 12.4 11.5 11C11.5 9 9 7 9 7Z" fill="white" fill-opacity=".4"/></svg></div>
+                <span class="nav-logo-text">Ever<span>Care</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="#portal-cleaning">Cleaning</a></li>
+                    <li><a href="#portal-care">Care</a></li>
+                    <li><a href="#founders">About</a></li>
+                    <li><a href="/pricing">Pricing</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><a href="tel:+15087361263" class="nav-phone"><i class="fa-solid fa-phone"></i> (508) 736-1263</a></li>
+                    <li><a href="#" class="btn-nav sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="nav_cta">Text Us — Free Quote</a></li>
+                </ul>
+            </nav>
+            <button type="button" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <nav id="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+            <a href="/" tabindex="-1">Home</a>
+            <a href="#portal-cleaning" tabindex="-1">Cleaning</a>
+            <a href="#portal-care" tabindex="-1">Care</a>
+            <a href="/pricing" tabindex="-1">Pricing</a>
+            <a href="#founders" tabindex="-1">About</a>
+            <a href="#contact-widget" tabindex="-1">Contact</a>
+            <a href="tel:+15087361263" tabindex="-1" style="letter-spacing:0;text-transform:none;font-size:1rem;"><i class="fa-solid fa-phone" style="margin-right:8px;color:var(--sage)"></i>(508) 736-1263</a>
+            <a href="#" class="btn-nav sms-link" tabindex="-1" data-msg="Hi! I'd like a free quote from EverCare." data-galink="mobile_nav_cta">Text Us — Free Quote</a>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1" aria-label="Main content">
+
+        <!-- HERO -->
+        <section id="hero">
+            <div class="hero-bg">
+                <div id="hero-parallax" style="will-change:transform">
+                    <svg width="100%" height="100%" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" role="img" aria-label="EverCare Home Services background">
+                        <title>EverCare Home Services Worcester MA – Home Cleaning and In-Home Care</title>
+                        <desc>Professional home cleaning and CNA-certified care in Central Massachusetts. Same trusted person every visit. Background-checked, insured, no contracts.</desc>
+                        <rect width="1200" height="800" fill="#1E3A52"/>
+                        <text x="50%" y="50%" font-size="36" fill="#89bc4c" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif">EverCare Home Services</text>
+                        <text x="50%" y="60%" font-size="20" fill="#c6d75d" text-anchor="middle" dominant-baseline="middle">Worcester · Central MA</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="hero-grid fi">
+                <div class="hero-left">
+                    <div class="hero-eyebrow" id="hero-eyebrow">Worcester &amp; Central MA · CORI-Verified · Insured</div>
+                    <div class="hero-social-proof">
+                        <span class="hero-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 stars</span>
+                        <span class="hero-rating-num">5.0</span>
+                        <span class="hero-rating-sep">·</span>
+                        <span class="hero-rating-count"><a href="https://g.page/r/evercare" target="_blank" rel="noopener noreferrer">47+ Google reviews</a></span>
+                        <span class="hero-rating-sep">·</span>
+                        <span class="hero-rating-local">Locally owned</span>
+                    </div>
+                    <h1 id="hero-h1">
+                        <span class="word">The</span> <span class="word">same</span> <span class="word">person.</span><br>
+                        <em><span class="word">Every</span> <span class="word">single</span> <span class="word">time.</span></em>
+                    </h1>
+                    <p class="hero-sub">Home cleaning and CNA-certified in-home care across Central Massachusetts — by people your family will know by name.</p>
+                    <a href="/pricing" class="hero-price-anchor">
+                        <span><i class="fa-solid fa-broom"></i> Cleaning from <strong>$120</strong> <small>(typical home $150–$180)</small></span>
+                        <span class="hero-price-dot">·</span>
+                        <span><i class="fa-solid fa-heart-pulse"></i> Care from <strong>$22/hr</strong></span>
+                        <span class="hero-price-dot">·</span>
+                        <span>Free quote · No commitment</span>
+                    </a>
+                    <div class="hero-cta-wrap">
+                        <a href="#" class="btn-hero lift-hover sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="hero_main_cta">
+                            <i class="fa-solid fa-comment-sms"></i> <span class="cta-text-desktop">Text Us for a Free Quote</span><span class="cta-text-mobile">Tap to Text — Takes 10 Seconds</span>
+                        </a>
+                        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+                            <span class="hero-reply"><strong>Renan replies within the hour.</strong> 7 days a week. No commitment.</span>
+                            <a href="tel:+15087361263" class="hero-phone">Or call (508) 736-1263</a>
+                        </div>
+                        <div class="hero-payment-note">
+                            <i class="fa-solid fa-credit-card"></i> We accept credit card, Zelle &amp; Venmo — you'll never need cash
+                        </div>
+                        <a href="/pricing" class="hero-pricing-link">Prefer to see pricing first? <i class="fa-solid fa-arrow-right"></i> View our rates</a>
+                    </div>
+                </div>
+                <div class="hero-right-photo">
+                    <!-- PLACEHOLDER: substituir por foto real quando disponível -->
+                    <svg width="420" height="500" viewBox="0 0 420 500" style="border-radius:var(--radius-lg) var(--radius-lg) 0 0; box-shadow:0 24px 48px rgba(0,0,0,.45);" role="img" aria-label="EverCare founders">
+                        <title>Renan &amp; Lalesca - Founders of EverCare</title>
+                        <rect width="420" height="500" fill="#2c4a6e"/>
+                        <text x="50%" y="45%" font-size="22" fill="#c6d75d" text-anchor="middle" font-family="sans-serif">Renan &amp; Lalesca</text>
+                        <text x="50%" y="55%" font-size="16" fill="#fff" text-anchor="middle">Founders · EverCare</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="guarantee-payment-row">
+                <div class="guarantee-badge"><i class="fa-solid fa-circle-check"></i> 100% Satisfaction Guarantee — or we re-clean for free</div>
+            </div>
+            <button class="hero-scroll" id="hero-scroll-btn" aria-label="Scroll to next section">
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </section>
+
+        <!-- TRUST BAR -->
+        <section id="trust-bar" aria-label="Why choose EverCare">
+            <div class="trust-bar-grid fi-stagger">
+                <div class="tb-col">
+                    <div class="tb-icon-wrap"><i class="fa-solid fa-user-check"></i></div>
+                    <div class="tb-title">CORI Background-Checked</div>
+                    <p class="tb-desc">Every professional passes Massachusetts' state criminal background verification before entering any client's home. No exceptions.</p>
+                </div>
+                <div class="tb-col">
+                    <div class="tb-icon-wrap"><i class="fa-solid fa-repeat"></i></div>
+                    <div class="tb-title">A Familiar Face Every Time</div>
+                    <p class="tb-desc">You'll always know who's coming through your door. Same cleaner. Same caregiver. Consistency you can count on.</p>
+                </div>
+                <div class="tb-col">
+                    <div class="tb-icon-wrap"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="tb-title">Fully Insured &amp; Bonded</div>
+                    <p class="tb-desc">General liability insurance covers every visit. If we break something, we make it right. No contracts, no cancellation fees.</p>
+                </div>
+                <div class="tb-col">
+                    <div class="tb-icon-wrap"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <div class="tb-title">Damage Protection</div>
+                    <p class="tb-desc">Licensed, bonded &amp; insured. If an accident happens, we take full responsibility and fix it — no questions asked.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOUNDERS -->
+        <section id="founders" class="sec" aria-labelledby="founders-heading" style="background:var(--white)">
+            <h2 id="founders-heading" class="sr-only">About EverCare Founders</h2>
+            <div class="founders-grid fi">
+                <div class="founders-photo-wrap">
+                    <!-- PLACEHOLDER: substituir por foto real -->
+                    <svg width="400" height="500" viewBox="0 0 400 500" style="border-radius:var(--radius-lg); width:100%;" role="img" aria-label="Renan and Lalesca Braga">
+                        <title>Renan &amp; Lalesca Braga - EverCare founders</title>
+                        <rect width="400" height="500" fill="#1E3A52"/>
+                        <text x="50%" y="45%" font-size="24" fill="#c6d75d" text-anchor="middle" font-family="sans-serif">Renan &amp; Lalesca</text>
+                        <text x="50%" y="55%" font-size="16" fill="#fff" text-anchor="middle">EverCare Founders</text>
+                    </svg>
+                    <div class="founders-photo-badge">
+                        <strong>Renan &amp; Lalesca</strong>
+                        <span>Founders · Worcester, MA</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="sec-tag">Who We Are</div>
+                    <div class="founders-quote">
+                        You're not hiring a company.<br>
+                        <em>You're inviting a person into your home.</em>
+                    </div>
+                    <p class="founders-text">Lalesca spent five years as a CNA in ICU and memory care units — watching families search desperately for someone trustworthy to care for a parent at home, and finding no real answer. She didn't start EverCare to build a business. She started it because she'd seen too many families carry that weight alone.</p>
+                    <p class="founders-text">Renan built his reputation in Central MA on a single thing: he responds. Text him at 11pm on a Sunday about your mother's care situation — he'll reply. Operations, scheduling, and every question that doesn't have an easy answer.</p>
+                    <div class="founders-creds">
+                        <span class="f-cred green"><i class="fa-solid fa-user-nurse"></i> Lalesca — CNA · 5+ Years ICU &amp; Memory Care</span>
+                        <p class="lalesca-human-line">"I grew up watching my grandmother be cared for by strangers. That's why I do this differently."</p>
+                        <span class="f-cred blue"><i class="fa-solid fa-phone"></i> Renan — Co-founder · Avg reply: under 1 hour, 7 days</span>
+                        <span class="f-cred blue"><i class="fa-solid fa-shield-halved"></i> All team members · CORI-verified · Fully insured</span>
+                    </div>
+                    <p class="local-impact-line"><i class="fa-solid fa-heart"></i> Proudly creating jobs for Central MA caregivers and supporting local community initiatives.</p>
+                    <div class="stat-strip fi" id="stat-strip">
+                        <div class="stat-item"><div class="stat-num" data-target="47">47</div><div class="stat-stars" aria-hidden="true">★★★★★</div><div class="stat-label">Google reviews</div></div>
+                        <div class="stat-item"><div class="stat-num" data-target="5" data-suffix="+">5+</div><div class="stat-label">Years CNA experience</div></div>
+                        <div class="stat-item"><div class="stat-num" data-target="29">29</div><div class="stat-label">Cities in Central MA</div></div>
+                    </div>
+                    <div class="founders-ctas">
+                        <a href="#" class="btn-sage lift-hover sms-link" data-msg="Hi! I'd like to talk to Lalesca about in-home care." data-galink="founders_care_cta"><i class="fa-solid fa-comment-sms"></i> Talk to Lalesca About Care</a>
+                        <a href="#" class="btn-sage-outline lift-hover sms-link" data-msg="Hi! I'd like a free cleaning quote from EverCare." data-galink="founders_cleaning_cta"><i class="fa-solid fa-broom"></i> Get a Cleaning Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- A DAY WITH EVERCARE -->
+        <section id="day-section" aria-labelledby="day-section-heading">
+            <div class="container">
+                <div class="day-header fi">
+                    <div class="sec-tag c" style="color:rgba(250,247,242,.35)">A Day With EverCare</div>
+                    <h2 id="day-section-heading" class="sec-title light" style="text-align:center;margin-top:8px">This is what <em>"the same person, every time"</em><br>actually looks like.</h2>
+                    <div class="sec-line c" style="margin-top:16px"></div>
+                </div>
+                <div class="day-legend fi"><div class="day-leg"><div class="day-leg-dot lc"></div> Cleaning</div><div class="day-leg"><div class="day-leg-dot la"></div> Care</div></div>
+                <div class="day-timeline fi-stagger">
+                    <div class="day-entry d-cleaning"><div class="day-dot"></div><div class="day-card"><div class="day-type"><i class="fa-solid fa-broom"></i> Cleaning</div><div class="day-time">6:47 AM</div><div class="day-card-title">Renan confirms the day's schedule</div><div class="day-detail">Before anyone leaves the house, every client knows who's coming and when.</div></div></div>
+                    <div class="day-entry d-care"><div class="day-dot"></div><div class="day-card"><div class="day-type"><i class="fa-solid fa-heart-pulse"></i> Care</div><div class="day-time">7:55 AM</div><div class="day-card-title">Lalesca arrives before Mrs. Williams' physical therapy</div><div class="day-detail">She already knows the appointment is at 8:30. She's been coming every Tuesday for six weeks.</div></div></div>
+                    <div class="day-entry d-cleaning"><div class="day-dot"></div><div class="day-card"><div class="day-type"><i class="fa-solid fa-broom"></i> Cleaning</div><div class="day-time">11:30 AM</div><div class="day-card-title">Same cleaner, same house, same order of rooms</div><div class="day-detail">The Garcia family stopped worrying about who's in their home the day they met her.</div></div></div>
+                    <div class="day-entry d-care"><div class="day-dot"></div><div class="day-card"><div class="day-type"><i class="fa-solid fa-heart-pulse"></i> Care</div><div class="day-time">2:00 PM</div><div class="day-card-title">Lalesca texts the family — from 300 miles away</div><div class="day-detail">"Your father had a good morning. Lunch went well." The daughter in New York exhales.</div></div></div>
+                    <div class="day-entry d-cleaning"><div class="day-dot"></div><div class="day-card"><div class="day-type"><i class="fa-solid fa-broom"></i> Cleaning</div><div class="day-time">6:30 PM</div><div class="day-card-title">The last house of the day — they left a thank-you note</div><div class="day-detail">Not a tip. A handwritten note: "We always feel better when you've been here."</div></div></div>
+                </div>
+                <div class="day-footer-note fi"><strong>Every moment above reflects a real type of day at EverCare.</strong><br>No strangers. No agencies. No surprises. The same person — every single time.</div>
+                <div style="text-align:center; margin-top:32px" class="fi">
+                    <a href="#" class="btn-sage lift-hover sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="day_section_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 32px;font-size:.92rem;border-radius:var(--radius)"><i class="fa-solid fa-comment-sms"></i> Text Us to Get Started</a>
+                    <p style="margin-top:10px;font-size:.75rem;color:rgba(255,255,255,.5)">(508) 736-1263 &nbsp;·&nbsp; We'll reply within the hour. No commitment.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY WE'RE DIFFERENT -->
+        <section class="sec sec-alt" aria-labelledby="why-different-title">
+            <div class="container">
+                <div class="fi" style="text-align:center;margin-bottom:48px">
+                    <div class="sec-tag c">The EverCare Difference</div>
+                    <h2 id="why-different-title" class="sec-title" style="text-align:center">What you expect from a home service.<br><em>What you actually get with EverCare.</em></h2>
+                    <div class="sec-line c"></div>
+                </div>
+                <div class="diff-grid fi-stagger">
+                    <div class="diff-item">
+                        <div class="diff-icon"><i class="fa-solid fa-user-slash"></i></div>
+                        <div class="diff-text"><strong>Rotating staff every visit</strong></div>
+                        <div class="diff-arrow">→</div>
+                        <div class="diff-icon diff-evercare"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="diff-text"><strong>The same person, always</strong></div>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon"><i class="fa-solid fa-file-contract"></i></div>
+                        <div class="diff-text"><strong>Hidden cancellation fees</strong></div>
+                        <div class="diff-arrow">→</div>
+                        <div class="diff-icon diff-evercare"><i class="fa-solid fa-handshake"></i></div>
+                        <div class="diff-text"><strong>No contracts, cancel anytime</strong></div>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon"><i class="fa-solid fa-flask"></i></div>
+                        <div class="diff-text"><strong>Harsh chemicals you can't name</strong></div>
+                        <div class="diff-arrow">→</div>
+                        <div class="diff-icon diff-evercare"><i class="fa-solid fa-leaf"></i></div>
+                        <div class="diff-text"><strong>Family-safe, pet-friendly products</strong></div>
+                    </div>
+                    <div class="diff-item">
+                        <div class="diff-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="diff-text"><strong>Wait days for a callback</strong></div>
+                        <div class="diff-arrow">→</div>
+                        <div class="diff-icon diff-evercare"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="diff-text"><strong>Reply within the hour, 7 days</strong></div>
+                    </div>
+                </div>
+                <div style="text-align:center;margin-top:36px" class="fi">
+                    <a href="#" class="btn-sage-outline lift-hover sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="why_diff_cta">Experience the difference — text us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES PORTALS -->
+        <section class="sec" id="services" aria-labelledby="services-title" style="background:var(--cream);padding-top:72px;padding-bottom:0">
+            <div class="container"><div class="fi" style="text-align:center"><div class="sec-tag c">What We Do</div><h2 id="services-title" class="sec-title" style="text-align:center">Two services. <em>One team you'll know by name.</em></h2><div class="sec-line c"></div><p class="sec-sub c">Most of our care clients started as cleaning clients. The same trust that earns a key to your home is what earns a role in your parent's day.</p></div></div>
+            <div class="portal-grid fi-stagger" style="margin-top:40px">
+                <a href="#" class="portal clean" id="portal-cleaning" aria-label="EverCare Home Cleaning — same cleaner every visit, from $120">
+                    <div class="portal-badge clean"><i class="fa-solid fa-star" style="margin-right:5px;font-size:.6rem"></i>Most Requested</div>
+                    <div class="portal-bg"><svg width="100%" height="100%" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Home cleaning service"><title>EverCare Home Cleaning</title><rect width="800" height="520" fill="#2a5f7a"/><text x="50%" y="50%" font-size="28" fill="#c6d75d" text-anchor="middle">Home Cleaning</text></svg></div>
+                    <div class="portal-body"><div class="portal-tag"><i class="fa-solid fa-broom"></i> Cleaning</div><div class="portal-emotional">You work hard enough already.</div><p>Same cleaner every visit — so you'll always know who's in your home. Family-safe, pet-friendly products. From $120.</p><div class="portal-pills"><span class="portal-pill">Regular</span><span class="portal-pill">Deep Clean</span><span class="portal-pill">Move-In/Out</span><span class="portal-pill">Airbnb</span><span class="portal-pill">Commercial</span></div><div class="portal-link">See Plans &amp; Pricing <i class="fa-solid fa-arrow-right"></i></div></div>
+                </a>
+                <a href="#" class="portal care" id="portal-care" aria-label="EverCare In-Home Senior Care — CNA-certified, from $22/hr">
+                    <div class="portal-badge care"><i class="fa-solid fa-user-nurse" style="margin-right:5px"></i>CNA-Certified</div>
+                    <div class="portal-bg"><svg width="100%" height="100%" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="In-home care service"><title>EverCare In-Home Care</title><rect width="800" height="520" fill="#3a6b47"/><text x="50%" y="50%" font-size="28" fill="#c6d75d" text-anchor="middle">In-Home Care</text></svg></div>
+                    <div class="portal-body"><div class="portal-tag"><i class="fa-solid fa-heart-pulse"></i> Care</div><div class="portal-emotional">Your parent deserves someone <em>they'll recognize at the door.</em></div><p>Lalesca personally matches every family with the right caregiver. Family-friendly, compassionate. From $22/hr.</p><div class="portal-pills"><span class="portal-pill">Senior Care</span><span class="portal-pill">Alzheimer's</span><span class="portal-pill">Post-Surgery</span><span class="portal-pill">Companion</span><span class="portal-pill">Respite</span></div><div class="portal-link">Talk to Lalesca About Care <i class="fa-solid fa-arrow-right"></i></div></div>
+                    <div class="care-security-strip"><div class="care-sec-item"><i class="fa-solid fa-user-nurse"></i> CNA-Certified</div><div class="care-sec-dot"></div><div class="care-sec-item"><i class="fa-solid fa-shield-halved"></i> CORI-Verified</div><div class="care-sec-dot"></div><div class="care-sec-item"><i class="fa-solid fa-person-circle-check"></i> Personally selected by Lalesca</div><div class="care-sec-dot"></div><div class="care-sec-item"><i class="fa-solid fa-file-contract"></i> No contracts</div></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="sec sec-alt" aria-labelledby="expect-title"><div class="container"><div class="fi" style="text-align:center;margin-bottom:0"><div class="sec-tag c">Simple Process</div><h2 id="expect-title" class="sec-title" style="text-align:center">From first message to first visit — <em>usually same week.</em></h2><div class="sec-line c"></div></div>
+        <div class="expect-strip fi-stagger">
+            <div class="expect-step">
+                <div class="expect-num">1</div>
+                <h3>Text or Call Us</h3>
+                <p>Tell us what you need — or just say hello. There's no script and no pressure.</p>
+                <div class="expect-micro"><i class="fa-solid fa-bolt"></i> Renan reads, checks your area, and replies — normally under 1 hour.</div>
+                <div class="expect-micro" style="margin-top:6px;font-style:italic">"Hi, I'm Renan. How can we help?"</div>
+            </div>
+            <div class="expect-step">
+                <div class="expect-num">2</div>
+                <h3>Get Your Quote or Care Plan</h3>
+                <p>You'll know the price — or the care approach — before we ever step into your home.</p>
+                <div class="expect-micro"><i class="fa-solid fa-bolt"></i> Transparent pricing, no hidden fees.</div>
+            </div>
+            <div class="expect-step">
+                <div class="expect-num">3</div>
+                <h3>Meet Your Person</h3>
+                <p>Your dedicated professional arrives on time. You'll know their name before they knock.</p>
+                <div class="expect-micro"><i class="fa-solid fa-bolt"></i> Care urgent? Often 24–48h</div>
+            </div>
+        </div>
+        <div style="text-align:center;margin-top:40px" class="fi"><a href="#" class="btn-sage lift-hover sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="how_it_works_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 32px;font-size:.92rem;border-radius:var(--radius)"><i class="fa-solid fa-comment-sms"></i> Text Us to Get Started</a><p style="margin-top:10px;font-size:.75rem;color:var(--warm-gray)">(508) 736-1263 &nbsp;·&nbsp; No forms. No waiting rooms. Just a text.</p></div></div></section>
+
+        <!-- TRUST SCORE + CANCEL EASY -->
+        <section class="sec sec-dark trust-score-section" aria-label="Trust indicators">
+            <div class="container" style="text-align:center">
+                <div class="fi">
+                    <div class="trust-score-circle" id="trust-score-circle">
+                        <svg viewBox="0 0 120 120" width="120" height="120">
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6"/>
+                            <circle cx="60" cy="60" r="54" fill="none" stroke="url(#trustGradient)" stroke-width="6" stroke-linecap="round" stroke-dasharray="339.292" stroke-dashoffset="60" id="trust-circle-fill" style="transition: stroke-dashoffset 1.5s ease;"/>
+                            <defs><linearGradient id="trustGradient" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4487bf"/><stop offset="100%" stop-color="#56c2c1"/></linearGradient></defs>
+                            <text x="60" y="55" text-anchor="middle" fill="white" font-size="28" font-weight="700" id="trust-score-num">98</text>
+                            <text x="60" y="75" text-anchor="middle" fill="rgba(255,255,255,.6)" font-size="12" font-weight="400">Trust Score</text>
+                        </svg>
+                    </div>
+                    <p style="color:rgba(255,255,255,.7);max-width:400px;margin:16px auto 0">Based on real reviews, background checks, insurance coverage, and response time.</p>
+                </div>
+                <div class="fi cancel-badge" style="margin-top:32px">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Cancel anytime — no penalty, no questions.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section aria-labelledby="faq-title" class="sec sec-dark" style="position:relative;overflow:hidden"><div style="position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.02) 1px,transparent 1px);pointer-events:none"></div><div class="container" style="position:relative;z-index:1"><div class="fi trust-quote-wrap"><div class="trust-quote-mark" aria-hidden="true">"</div><p class="trust-quote-line1">Why do families trust us with their parents?</p><p class="trust-quote-line2">Because they already trust us with their homes."</p><div class="trust-quote-rule"></div></div><div style="text-align:center;margin-bottom:8px" class="fi"><div class="sec-tag c" style="color:rgba(250,247,242,.4)">Common Questions</div><h2 id="faq-title" class="sec-title light" style="text-align:center">Everything you want to know — <em>before you text us.</em></h2></div><div class="faq-tabs fi" role="tablist" style="margin-top:32px"><button class="faq-tab" role="tab" id="tab-cleaning" aria-selected="true" aria-controls="faq-cleaning" tabindex="0">🧹 Cleaning</button><button class="faq-tab" role="tab" id="tab-care" aria-selected="false" aria-controls="faq-care" tabindex="-1">❤️ Care</button><button class="faq-tab" role="tab" id="tab-general" aria-selected="false" aria-controls="faq-general" tabindex="-1">📋 General</button></div>
+        <div id="faq-cleaning" class="faq-panel" role="tabpanel" aria-labelledby="tab-cleaning" aria-hidden="false"><details><summary>How much does home cleaning cost? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Regular cleaning starts at $120 (typical 3-bed home $150–$180). Deep cleans from $180. Move-in/out from $200. Text us for a same-day quote.</div></div></details><details><summary>What's included in a regular cleaning? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>All rooms: dusting, vacuuming, mopping, surfaces wiped, bathrooms scrubbed, kitchen cleaned. Family-safe, pet-friendly products available.</div></div></details><details><summary>Do I need to be home during the cleaning? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>No. Most clients give us a key after the first visit. Because it's always the same person, you'll feel safe.</div></div></details><details><summary>Do you bring your own supplies? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Yes, professional-grade supplies. If you prefer your own products, just let us know.</div></div></details><details><summary>What if I'm not satisfied? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>We redo it for free — no questions. Text Renan directly.</div></div></details><details><summary>Do you clean Airbnbs? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Yes, turnover cleaning for Airbnb hosts and landlords across Central MA.</div></div></details></div>
+        <div id="faq-care" class="faq-panel" role="tabpanel" aria-labelledby="tab-care" aria-hidden="true" style="display:none"><details><summary>How quickly can care start? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Usually within the same week. For urgent cases, often 24-48 hours.</div></div></details><details><summary>How much does care cost? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Starts at $22/hour with a 4-hour minimum. Text Lalesca for a care plan.</div></div></details><details><summary>What does a CNA caregiver do? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Personal care, medication reminders, meal prep, light housekeeping, companionship, transportation.</div></div></details><details><summary>My parent resists help. How to handle? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Lalesca starts with a low-key companion visit. Most families see resistance turn into routine quickly.</div></div></details><details><summary>I don't live nearby. Can you still help? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Absolutely. Lalesca works with long-distance families, providing direct updates.</div></div></details><details><summary>What if caregiver isn't a good fit? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>We rematch you — no hassle. Lalesca handles it directly.</div></div></details></div>
+        <div id="faq-general" class="faq-panel" role="tabpanel" aria-labelledby="tab-general" aria-hidden="true" style="display:none"><details><summary>Do you send the same person every visit? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Yes — always. One dedicated professional, every single time. No strangers.</div></div></details><details><summary>Are there contracts? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>No contracts. No cancellation fees. No minimum visits.</div></div></details><details><summary>What is a CORI check? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Massachusetts criminal background verification for all team members.</div></div></details><details><summary>Can I use both cleaning and care? <i class="fa-solid fa-chevron-down"></i></summary><div class="faq-body"><div>Yes, many families start with cleaning and add care later.</div></div></details></div>
+        </div></section>
+
+        <!-- TESTIMONIALS -->
+        <section aria-labelledby="testi-title" class="sec sec-dark"><div class="container"><div class="fi" style="text-align:center;margin-bottom:44px"><div class="sec-tag c" style="color:rgba(250,247,242,.4)">Client Reviews</div><h2 id="testi-title" class="sec-title light" style="text-align:center">Families trusted us with their home.<br><em>Then with their parent.</em></h2><div class="sec-line c"></div></div>
+        <div class="testi-featured fi"><div class="testi-featured-inner"><div class="testi-featured-avatar"><div class="testi-avatar-placeholder">R</div></div><div class="testi-featured-body"><span class="testi-stars testi-stars-lg" aria-hidden="true">★★★★★</span><span class="sr-only">5 stars</span><blockquote>"My father resisted outside care for years. Now he genuinely looks forward to her visits."</blockquote><cite><strong>Robert K.</strong> · Shrewsbury, MA · Care Client · Verified Customer</cite></div></div></div>
+        <div class="testi-trio fi-stagger"><div class="testi-card"><div class="testi-top"><div class="testi-avatar" style="background:var(--sage)">M</div><div class="testi-info"><strong>Maria T.</strong><span>Framingham, MA · Cleaning + Care</span></div></div><span class="testi-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 stars</span><blockquote>"Having one trusted team handle everything has been a game changer for our family."</blockquote><div class="testi-badge">Verified Customer</div></div><div class="testi-card"><div class="testi-top"><div class="testi-avatar" style="background:var(--charcoal-mid)">P</div><div class="testi-info"><strong>Patricia L.</strong><span>Auburn, MA · Cleaning Client</span></div></div><span class="testi-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 stars</span><blockquote>"From the first call to the first visit, everything was seamless. My house hasn't looked this good in years."</blockquote><div class="testi-badge">Verified Customer</div></div><div class="testi-card"><div class="testi-top"><div class="testi-avatar" style="background:var(--gold)">J</div><div class="testi-info"><strong>Jennifer M.</strong><span>Shrewsbury, MA · Cleaning Client</span></div></div><span class="testi-stars" aria-hidden="true">★★★★★</span><span class="sr-only">5 stars</span><blockquote>"I've tried three other cleaning services. None sent the same person twice. EverCare has sent the same cleaner every time."</blockquote><div class="testi-badge">Verified Customer</div></div></div>
+        <div style="text-align:center;margin-top:24px" class="fi"><a href="https://g.page/r/evercare" target="_blank" rel="noopener noreferrer" id="gbp-reviews-link" style="font-size:.82rem;color:var(--gold-light);font-weight:600;display:inline-flex;align-items:center;gap:6px;padding:14px 0"><i class="fa-brands fa-google"></i> See all our reviews on Google</a></div></div></section>
+
+        <!-- FEATURED SERVICES -->
+        <section class="sec" aria-labelledby="featured-title"><div class="container"><div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px" class="fi"><div><div class="sec-tag">Our Services</div><h2 id="featured-title" class="sec-title">Built for how <em>you actually live</em></h2></div><a href="#" style="font-size:.85rem;font-weight:600;color:var(--sage);letter-spacing:.04em" class="fi">View all services →</a></div><div class="featured-grid"><div class="featured-card fi"><div class="featured-card-img"><div class="fc-img-ph"><i class="fa-solid fa-house-laptop"></i></div></div><div class="featured-card-body"><div class="fc-label">Cleaning</div><div class="fc-title">Airbnb Cleaning</div><div class="fc-desc">Fast turnovers, Superhost-level standards.</div><a href="#" class="fc-link">Learn more →</a></div></div><div class="featured-card fi"><div class="featured-card-img"><div class="fc-img-ph"><i class="fa-solid fa-box-open"></i></div></div><div class="featured-card-body"><div class="fc-label">Cleaning</div><div class="fc-title">Move In / Move Out</div><div class="fc-desc">Start fresh or leave spotless. Deep cleaning.</div><a href="#" class="fc-link">Learn more →</a></div></div><div class="featured-card fi"><div class="featured-card-img"><div class="fc-img-ph"><i class="fa-solid fa-hands-holding-heart"></i></div></div><div class="featured-card-body"><div class="fc-label">Care</div><div class="fc-title">Senior Care</div><div class="fc-desc">Compassionate daily support for elderly loved ones.</div><a href="#" class="fc-link">Learn more →</a></div></div><div class="featured-card fi"><div class="featured-card-img"><div class="fc-img-ph"><i class="fa-solid fa-building"></i></div></div><div class="featured-card-body"><div class="fc-label">Cleaning</div><div class="fc-title">Commercial Cleaning</div><div class="fc-desc">Professional-grade cleaning for offices and small businesses.</div><a href="#" class="fc-link">Learn more →</a></div></div></div></div></section>
+
+        <!-- SERVICE AREAS STRIP -->
+        <div class="areas-strip fi"><div class="container"><div class="areas-row"><span class="area-label"><i class="fa-solid fa-broom" style="color:var(--sage);margin-right:5px"></i>Cleaning:</span><a href="/worcester-cleaning" class="area-chip">Worcester</a><a href="/shrewsbury-cleaning" class="area-chip">Shrewsbury</a><a href="/framingham-cleaning" class="area-chip">Framingham</a><a href="/holden-cleaning" class="area-chip">Holden</a><a href="/auburn-cleaning" class="area-chip">Auburn</a><a href="/natick-cleaning" class="area-chip">Natick</a><a href="/newton-cleaning" class="area-chip">Newton</a><a href="/wellesley-cleaning" class="area-chip">Wellesley</a><a href="/grafton-cleaning" class="area-chip">Grafton</a><a href="/northborough-cleaning" class="area-chip">Northborough</a><a href="/locations" class="area-chip area-more">+ 19 more cities →</a></div><div class="areas-row"><span class="area-label"><i class="fa-solid fa-heart-pulse" style="color:var(--gold);margin-right:5px"></i>Care:</span><a href="/worcester-care" class="area-chip care-chip">Worcester</a><a href="/shrewsbury-care" class="area-chip care-chip">Shrewsbury</a><a href="/framingham-care" class="area-chip care-chip">Framingham</a><a href="/holden-care" class="area-chip care-chip">Holden</a><a href="/auburn-care" class="area-chip care-chip">Auburn</a><a href="/natick-care" class="area-chip care-chip">Natick</a><a href="/newton-care" class="area-chip care-chip">Newton</a><a href="/wellesley-care" class="area-chip care-chip">Wellesley</a><a href="/locations" class="area-chip care-chip area-more">All care areas →</a></div></div></div>
+
+        <!-- Cross-sell -->
+        <div class="cross-sell"><div class="cross-inner"><div class="cross-text"><i class="fa-solid fa-people-roof"></i><span><strong>Already a cleaning client?</strong> Many families add care when a parent needs support. One team, two services — you already know us.</span></div><a href="#" class="cross-cta sms-link" data-msg="Hi! I'd like to talk to Lalesca about in-home care." data-galink="cross_sell_cta"><i class="fa-solid fa-comment-sms"></i> Ask About Care</a></div></div>
+
+        <!-- CTA FINAL -->
+        <div class="cta-final-wrap"><section id="cta-final"><div class="fi" style="position:relative;z-index:2"><div class="avail-badge pulse-subtle"><span class="avail-dot"></span><span id="avail-text">We have openings this week</span></div><h2>Ready when you are. <em>No Contracts — Ever.</em></h2><p class="cta-sub-text">Whether you need your home cleaned or your parent cared for — text us. We'll get back to you within the hour, any day of the week.</p><div class="cta-cards"><a href="#" class="cta-card cleaning-card sms-link" data-msg="Hi! I'd like a free cleaning quote from EverCare." data-galink="final_cleaning_cta"><i class="fa-solid fa-broom"></i> <span>Text Us for Cleaning</span></a><a href="#" class="cta-card care-card sms-link" data-msg="Hi! I'd like to talk to Lalesca about in-home care." data-galink="final_care_cta"><i class="fa-solid fa-heart-pulse"></i> <span>Talk to Lalesca About Care</span></a></div><p style="font-size:.82rem;color:rgba(255,255,255,.45);margin-top:20px;position:relative;z-index:1">Prefer to talk? <a href="tel:+15087361263" style="color:var(--gold-light);font-weight:600;text-decoration:none">(508) 736-1263</a> &nbsp;·&nbsp; <a href="mailto:info@evercarehomeservice.com" style="color:rgba(255,255,255,.55);text-decoration:none;font-weight:400">or email us directly</a></p><div class="cta-trust"><span class="cta-t"><i class="fa-solid fa-shield-halved"></i> Fully insured</span><span class="cta-sep"></span><span class="cta-t"><i class="fa-solid fa-file-contract"></i> No contracts</span><span class="cta-sep"></span><span class="cta-t"><i class="fa-solid fa-star"></i> 5.0 Google rating</span></div></div></section></div>
+
+        <!-- BLOG -->
+        <section class="sec" id="blog" aria-label="From the EverCare blog"><div class="container"><div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;flex-wrap:wrap;gap:16px" class="fi"><div><div class="sec-tag">From Our Blog</div><h2 class="sec-title" style="margin-top:6px">Still researching? <em>We wrote this for you.</em></h2></div><a href="/blog" style="font-size:.85rem;font-weight:600;color:var(--sage);text-decoration:none;border-bottom:1px solid rgba(61,90,71,.3);padding-bottom:2px;white-space:nowrap">All articles →</a></div><div class="blog-grid fi-stagger"><a href="#" class="blog-card"><div class="blog-card-img"><i class="fa-solid fa-broom"></i></div><div class="blog-card-body"><div class="blog-cat">Cleaning</div><div class="blog-card-title">How to Choose a Home Cleaning Service in Worcester (Without Getting Burned)</div><div class="blog-card-excerpt">5 questions every family should ask before handing over a key.</div><span class="blog-card-link">Read article →</span></div></a><a href="#" class="blog-card"><div class="blog-card-img"><i class="fa-solid fa-heart-pulse"></i></div><div class="blog-card-body"><div class="blog-cat">Care</div><div class="blog-card-title">7 Signs Your Parent Needs In-Home Care (And Why Most Families Wait Too Long)</div><div class="blog-card-excerpt">The signs are subtle at first. A missed meal, a forgotten appointment.</div><span class="blog-card-link">Read article →</span></div></a><a href="#" class="blog-card"><div class="blog-card-img"><i class="fa-solid fa-house-chimney"></i></div><div class="blog-card-body"><div class="blog-cat">Airbnb</div><div class="blog-card-title">The Airbnb Cleaning Checklist That Keeps Superhosts in Central MA at 5 Stars</div><div class="blog-card-excerpt">Every item on the list our team uses between guest stays.</div><span class="blog-card-link">Read article →</span></div></a></div></div></section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="nav-logo" style="margin-bottom:0">
+                    <div class="nav-logo-mark"><svg viewBox="0 0 18 18" fill="none"><path d="M9 2C9 2 3 5.5 3 10.5C3 13.5 5.7 16 9 16C12.3 16 15 13.5 15 10.5C15 5.5 9 2 9 2Z" fill="white" fill-opacity=".9"/><path d="M9 7C9 7 6.5 9 6.5 11C6.5 12.4 7.6 13.5 9 13.5C10.4 13.5 11.5 12.4 11.5 11C11.5 9 9 7 9 7Z" fill="white" fill-opacity=".4"/></svg></div>
+                    <span class="nav-logo-text" style="color:var(--cream)">Ever<span style="color:var(--gold)">Care</span></span>
+                </a>
+                <p>Professional home cleaning and CNA-certified in-home care across Central Massachusetts. Locally owned, fully insured — you'll always know exactly who's coming through your door.</p>
+                <div class="footer-payment"><i class="fa-solid fa-credit-card"></i> We accept credit card, Zelle &amp; Venmo</div>
+                <div class="footer-socials">
+                    <a href="https://www.facebook.com/evercarehomeservice/" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/homeservicesevercare/" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://g.page/r/evercare" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="Google Reviews"><i class="fa-brands fa-google"></i></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4>Cleaning</h4><ul><li><a href="/services/house-cleaning">House Cleaning</a></li><li><a href="/services/deep-cleaning">Deep Cleaning</a></li><li><a href="/services/move-in-out-cleaning">Move-In/Out</a></li><li><a href="/services/airbnb-cleaning">Airbnb Cleaning</a></li><li><a href="/services/commercial-cleaning">Commercial</a></li><li><a href="/pricing">Pricing</a></li></ul></div>
+            <div class="footer-col"><h4>Care</h4><ul><li><a href="/care">All Care Services</a></li><li><a href="/care/senior-care">Senior Care</a></li><li><a href="/care/companion-care">Companion Care</a></li><li><a href="/care/personal-care">Personal Care</a></li><li><a href="/pricing">Care Pricing</a></li></ul></div>
+            <div class="footer-col"><h4>Company</h4><ul><li><a href="/about">About EverCare</a></li><li><a href="/blog">Blog</a></li><li><a href="/careers">Careers</a></li><li><a href="/refer">Refer a Friend</a></li><li><a href="/contact">Contact Us</a></li><li><a href="/faq">FAQ</a></li></ul></div>
+            <div class="footer-col"><h4>Top Areas</h4><ul><li><a href="/worcester-cleaning">Worcester Cleaning</a></li><li><a href="/worcester-care">Worcester Care</a></li><li><a href="/shrewsbury-cleaning">Shrewsbury Cleaning</a></li><li><a href="/framingham-care">Framingham Care</a></li><li><a href="/newton-cleaning">Newton Cleaning</a></li><li><a href="/locations">All 29 Cities →</a></li></ul></div>
+        </div>
+        <div class="footer-cta">
+            <div class="footer-cta-inner">
+                <p><strong>Ready to start?</strong> Text us now — Renan replies within the hour.</p>
+                <div>
+                    <a href="tel:+15087361263" class="footer-cta-phone"><i class="fa-solid fa-phone"></i> (508) 736-1263</a>
+                    <a href="#" class="btn-sage sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="footer_cta">Text Us for a Free Quote</a>
+                </div>
+                <p class="footer-cta-guarantee"><i class="fa-solid fa-shield-halved"></i> Licensed, Bonded &amp; Insured — Satisfaction Guaranteed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; <span id="footer-year"></span> EverCare Home Services LLC. All rights reserved. Fully insured &amp; bonded.</span>
+            <div><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/sitemap">Sitemap</a></div>
+        </div>
+    </footer>
+
+    <!-- CONTACT WIDGET -->
+    <div id="contact-widget" aria-label="Contact options"><div id="widget-panel" aria-hidden="true"><a href="#" class="widget-item sms-link" data-msg="Hi! I'd like a free quote from EverCare." data-galink="widget_sms"><div class="widget-icon sms"><i class="fa-solid fa-comment-sms"></i></div><div class="widget-text"><strong>Text Us</strong><span>Reply within the hour</span></div></a><a href="tel:+15087361263" class="widget-item"><div class="widget-icon phone"><i class="fa-solid fa-phone"></i></div><div class="widget-text"><strong>(508) 736-1263</strong><span>Call us directly</span></div></a><a href="mailto:info@evercarehomeservice.com" class="widget-item"><div class="widget-icon email"><i class="fa-solid fa-envelope"></i></div><div class="widget-text"><strong>Email Us</strong><span>info@evercarehomeservice.com</span></div></a></div><button type="button" id="widget-toggle" aria-label="Open contact options" aria-expanded="false"><i class="fa-solid fa-comment-dots"></i></button></div>
+
+    <div id="sticky-mobile-cta" style="display:none"><a href="#" class="smc-clean sms-link" data-msg="Hi! I'd like a free cleaning quote." data-galink="mobile_sticky_clean"><i class="fa-solid fa-broom"></i> Cleaning Quote</a><a href="#" class="smc-care sms-link" data-msg="Hi! I'd like to talk to Lalesca about care." data-galink="mobile_sticky_care"><i class="fa-solid fa-heart-pulse"></i> Talk to Lalesca</a></div>
+
+    <!-- EXIT INTENT MODAL -->
+    <div id="exit-modal" class="exit-modal" aria-hidden="true">
+        <div class="exit-modal-content">
+            <button class="exit-modal-close" aria-label="Close">&times;</button>
+            <i class="fa-solid fa-gift" style="font-size:2.5rem;color:var(--gold)"></i>
+            <h3>Wait — get $15 off your first clean</h3>
+            <p>This week only. No commitment. Just mention this offer when you text.</p>
+            <a href="#" class="btn-sage sms-link" data-msg="Hi! I'd like the $15 off first clean offer." data-galink="exit_modal_cta">Text Us to Claim</a>
+            <p class="exit-modal-fine">Offer for new clients only. One per household.</p>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        // ========== CONFIGURAÇÕES GLOBAIS ==========
+        const EVERCARE_PHONE = '+15087361263';
+        const REVIEW_COUNT = 47;
+        document.body.classList.add('rr');
+
+        // ========== BANNER DE COOKIES ==========
+        (function() {
+            let gaEnabled = false;
+            const consentGiven = localStorage.getItem('evercare_ga_consent');
+            if (consentGiven === 'true') {
+                enableGA4();
+            } else if (consentGiven === null) {
+                const banner = document.createElement('div');
+                banner.id = 'cookie-banner';
+                banner.style.cssText = 'position:fixed; bottom:20px; left:20px; right:20px; background:#0D1E2E; color:#fff; padding:16px 24px; border-radius:12px; z-index:10000; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; box-shadow:0 8px 32px rgba(0,0,0,0.2); font-size:14px;';
+                banner.innerHTML = '<span>🍪 We use cookies to improve your experience. By using our site, you agree to our <a href="/privacy" style="color:#c6d75d; text-decoration:underline;">Privacy Policy</a>.</span><div style="display:flex; gap:12px;"><button id="cookie-accept" style="background:#89bc4c; border:none; color:#fff; padding:8px 20px; border-radius:40px; cursor:pointer; font-weight:600;">Accept</button><button id="cookie-decline" style="background:transparent; border:1px solid #fff; color:#fff; padding:8px 20px; border-radius:40px; cursor:pointer;">Decline</button></div>';
+                document.body.appendChild(banner);
+                document.getElementById('cookie-accept').addEventListener('click', () => {
+                    localStorage.setItem('evercare_ga_consent', 'true');
+                    banner.remove();
+                    enableGA4();
+                });
+                document.getElementById('cookie-decline').addEventListener('click', () => {
+                    localStorage.setItem('evercare_ga_consent', 'false');
+                    banner.remove();
+                });
+            }
+            function enableGA4() {
+                if (gaEnabled) return;
+                gaEnabled = true;
+                const script = document.createElement('script');
+                script.src = 'https://www.googletagmanager.com/gtag/js?id=G-97BZ8JEDHZ';
+                script.async = true;
+                script.onload = () => {
+                    window.dataLayer = window.dataLayer || [];
+                    window.gtag = function(){ dataLayer.push(arguments); };
+                    gtag('js', new Date());
+                    gtag('config', 'G-97BZ8JEDHZ');
+                };
+                document.head.appendChild(script);
+            }
+        })();
+
+        // ========== READING PROGRESS BAR ==========
+        (function() {
+            const bar = document.getElementById('reading-progress');
+            if (!bar) return;
+            window.addEventListener('scroll', () => {
+                const winHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (window.scrollY / winHeight) * 100;
+                bar.style.width = scrolled + '%';
+            }, {passive: true});
+        })();
+
+        // ========== EXIT INTENT MODAL ==========
+        (function() {
+            const modal = document.getElementById('exit-modal');
+            if (!modal) return;
+            let shown = false;
+            const closeBtn = modal.querySelector('.exit-modal-close');
+            function closeModal() {
+                modal.setAttribute('aria-hidden', 'true');
+                modal.style.display = 'none';
+            }
+            document.addEventListener('mouseleave', (e) => {
+                if (!shown && e.clientY <= 0) {
+                    shown = true;
+                    modal.setAttribute('aria-hidden', 'false');
+                    modal.style.display = 'flex';
+                }
+            });
+            if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        })();
+
+        // ========== SMS LINKS ==========
+        function showModal(message, phone) {
+            const modal = document.createElement('div');
+            modal.id = 'sms-modal-overlay';
+            modal.style.cssText = 'position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.8); display:flex; align-items:center; justify-content:center; z-index:20000;';
+            modal.innerHTML = '<div style="background:#fff; max-width:320px; width:90%; border-radius:20px; padding:24px; text-align:center;">' +
+                '<i class="fa-solid fa-phone" style="font-size:40px; color:#4487bf; margin-bottom:16px;"></i>' +
+                '<p style="margin-bottom:20px; font-size:16px;">Prefer to call us directly?</p>' +
+                '<a href="tel:' + phone + '" style="display:block; background:#4487bf; color:#fff; padding:12px; border-radius:40px; text-decoration:none; margin-bottom:12px; font-weight:600;">Call Now</a>' +
+                '<button id="modal-copy" style="background:transparent; border:1px solid #ccc; padding:12px; border-radius:40px; width:100%; cursor:pointer;">Copy Number</button>' +
+                '<button id="modal-close" style="background:transparent; border:none; margin-top:12px; color:#999; cursor:pointer;">Close</button></div>';
+            document.body.appendChild(modal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+            document.getElementById('modal-copy').addEventListener('click', () => {
+                navigator.clipboard.writeText(phone.replace('+', '')).then(() => {
+                    modal.remove();
+                    const toast = document.createElement('div');
+                    toast.style.cssText = 'position:fixed; bottom:100px; left:50%; transform:translateX(-50%); background:#0D1E2E; color:#c6d75d; padding:12px 24px; border-radius:40px; z-index:30000; font-weight:600; font-size:14px; transition:opacity .4s; opacity:0;';
+                    toast.textContent = 'Number copied to clipboard';
+                    document.body.appendChild(toast);
+                    requestAnimationFrame(() => { toast.style.opacity = '1'; });
+                    setTimeout(() => { toast.style.opacity = '0'; setTimeout(() => toast.remove(), 400); }, 2500);
+                });
+            });
+            document.getElementById('modal-close').addEventListener('click', () => modal.remove());
+        }
+
+        document.querySelectorAll('.sms-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const msg = link.getAttribute('data-msg') || "Hi! I'd like to learn more about EverCare. Can you help me out?";
+                const gaLabel = link.getAttribute('data-galink') || 'general_cta';
+                const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+                if (!isMobile) {
+                    showModal(msg, EVERCARE_PHONE);
+                    return;
+                }
+                if (window.gtag) gtag('event', 'sms_click', { event_category: 'lead', event_label: gaLabel });
+                window.location.href = 'sms:' + EVERCARE_PHONE + '?body=' + encodeURIComponent(msg);
+            });
+        });
+
+        // ========== URGENCY BAR ==========
+        (function() {
+            const ub = document.getElementById('urgency-bar');
+            if (!ub) return;
+            const closedUntil = localStorage.getItem('ub_closed_until');
+            if (closedUntil && parseInt(closedUntil) > Date.now()) {
+                ub.remove();
+                return;
+            }
+            const closeBtn = ub.querySelector('.close-urgency');
+            if (closeBtn) {
+                closeBtn.addEventListener('click', () => {
+                    const until = Date.now() + (7 * 24 * 60 * 60 * 1000);
+                    localStorage.setItem('ub_closed_until', until);
+                    ub.remove();
+                });
+            }
+        })();
+
+        // ========== SKIP TO CONTENT ==========
+        document.getElementById('skip-link').addEventListener('click', (e) => {
+            e.preventDefault();
+            const h1 = document.getElementById('hero-h1');
+            if (h1) {
+                h1.setAttribute('tabindex', '-1');
+                h1.focus({ preventScroll: false });
+            }
+        });
+
+        // ========== MENU MOBILE ==========
+        (function() {
+            const menu = document.getElementById('mobile-menu');
+            const hamburger = document.getElementById('hamburger');
+            if (!menu || !hamburger) return;
+
+            function openMenu() {
+                menu.classList.add('open');
+                menu.setAttribute('aria-hidden', 'false');
+                hamburger.setAttribute('aria-expanded', 'true');
+                hamburger.setAttribute('aria-label', 'Close menu');
+                hamburger.querySelector('i').className = 'fa-solid fa-xmark';
+                const firstLink = menu.querySelector('a');
+                if (firstLink) firstLink.focus();
+                menu.querySelectorAll('a').forEach(a => a.setAttribute('tabindex', '0'));
+            }
+
+            function closeMenu() {
+                menu.classList.remove('open');
+                menu.setAttribute('aria-hidden', 'true');
+                hamburger.setAttribute('aria-expanded', 'false');
+                hamburger.setAttribute('aria-label', 'Open menu');
+                hamburger.querySelector('i').className = 'fa-solid fa-bars';
+                hamburger.focus();
+                menu.querySelectorAll('a').forEach(a => a.setAttribute('tabindex', '-1'));
+            }
+
+            hamburger.addEventListener('click', () => {
+                if (menu.classList.contains('open')) closeMenu();
+                else openMenu();
+            });
+            menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) closeMenu(); });
+            window.addEventListener('resize', () => { if (window.innerWidth > 900 && menu.classList.contains('open')) closeMenu(); });
+            menu.querySelectorAll('a').forEach(a => a.setAttribute('tabindex', '-1'));
+        })();
+
+        // ========== STICKY MOBILE CTA ==========
+        (function() {
+            const bar = document.getElementById('sticky-mobile-cta');
+            if (!bar) return;
+            function checkSticky() {
+                if (window.innerWidth > 768) {
+                    bar.classList.remove('visible');
+                    document.body.classList.remove('has-sticky-cta');
+                    return;
+                }
+                if (window.scrollY > 300) {
+                    bar.classList.add('visible');
+                    document.body.classList.add('has-sticky-cta');
+                } else {
+                    bar.classList.remove('visible');
+                    document.body.classList.remove('has-sticky-cta');
+                }
+            }
+            window.addEventListener('scroll', checkSticky, {passive: true});
+            window.addEventListener('resize', checkSticky);
+            checkSticky();
+        })();
+
+        // ========== PERSONALIZAÇÃO POR CIDADE ==========
+        (function() {
+            const params = new URLSearchParams(window.location.search);
+            const city = (params.get('city') || params.get('from') || '').toLowerCase().replace(/[^a-z]/g, '');
+            const cities = {worcester:'Worcester', shrewsbury:'Shrewsbury', framingham:'Framingham', holden:'Holden', auburn:'Auburn', natick:'Natick', newton:'Newton', wellesley:'Wellesley'};
+            if (cities[city]) {
+                const cityName = cities[city];
+                const eyebrow = document.getElementById('hero-eyebrow');
+                if (eyebrow) eyebrow.innerHTML = cityName + ' &nbsp;·&nbsp; CORI-Verified &nbsp;·&nbsp; Insured';
+                const avail = document.getElementById('avail-text');
+                if (avail) avail.textContent = 'We have openings this week in ' + cityName;
+                const reviewLink = document.querySelector('.hero-rating-count a');
+                if (reviewLink) reviewLink.textContent = '47+ reviews in ' + cityName;
+            }
+        })();
+
+        // ========== PARALLAX ==========
+        (function() {
+            const hero = document.getElementById('hero');
+            const parallaxEl = document.getElementById('hero-parallax');
+            if (!hero || !parallaxEl) return;
+            let ticking = false;
+            let isVisible = true;
+            function updateParallax() {
+                if (!isVisible) return;
+                const sy = window.scrollY;
+                if (sy < window.innerHeight) {
+                    parallaxEl.style.transform = 'translateY(' + (sy * 0.28) + 'px)';
+                }
+                ticking = false;
+            }
+            const observer = new IntersectionObserver((entries) => {
+                isVisible = entries[0].isIntersecting;
+                if (!isVisible) parallaxEl.style.transform = '';
+            }, { threshold: 0 });
+            observer.observe(hero);
+            window.addEventListener('scroll', () => {
+                if (!ticking && isVisible) {
+                    requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }, { passive: true });
+        })();
+
+        // ========== FAQ TABS ==========
+        (function() {
+            const tabs = document.querySelectorAll('.faq-tab');
+            const panels = {
+                cleaning: document.getElementById('faq-cleaning'),
+                care: document.getElementById('faq-care'),
+                general: document.getElementById('faq-general')
+            };
+            function activateTab(tabId) {
+                tabs.forEach(tab => {
+                    const active = tab.id === tabId;
+                    tab.setAttribute('aria-selected', active);
+                    tab.tabIndex = active ? 0 : -1;
+                });
+                Object.keys(panels).forEach(key => {
+                    const panel = panels[key];
+                    if (panel) {
+                        const active = (key === tabId.replace('tab-', ''));
+                        panel.setAttribute('aria-hidden', !active);
+                        panel.style.display = active ? 'flex' : 'none';
+                    }
+                });
+            }
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => activateTab(tab.id));
+                tab.addEventListener('keydown', (e) => {
+                    let index = Array.from(tabs).indexOf(tab);
+                    if (e.key === 'ArrowRight') {
+                        e.preventDefault();
+                        index = (index + 1) % tabs.length;
+                        tabs[index].focus();
+                        activateTab(tabs[index].id);
+                    } else if (e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        index = (index - 1 + tabs.length) % tabs.length;
+                        tabs[index].focus();
+                        activateTab(tabs[index].id);
+                    }
+                });
+            });
+            activateTab('tab-cleaning');
+        })();
+
+        // ========== YEAR FOOTER ==========
+        document.getElementById('footer-year') && (document.getElementById('footer-year').textContent = new Date().getFullYear());
+
+        // ========== SCROLL REVEAL ==========
+        const ioReveal = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('vis');
+                    if (e.target.classList.contains('testi-featured')) e.target.classList.add('testi-vis');
+                    if (e.target.classList.contains('founders-photo-wrap')) e.target.classList.add('photo-vis');
+                    if (e.target.classList.contains('trust-quote-wrap')) e.target.classList.add('quote-vis');
+                }
+            });
+        }, { threshold: 0.2, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.fi').forEach(el => ioReveal.observe(el));
+
+        // ========== HERO WORD ANIMATION ==========
+        const words = document.querySelectorAll('#hero-h1 .word');
+        words.forEach((word, i) => { setTimeout(() => word.classList.add('word-vis'), 100 + i * 120); });
+
+        // ========== COUNTERS ==========
+        (function() {
+            const strip = document.getElementById('stat-strip');
+            if (!strip) return;
+            let counted = false;
+            function runCountup() {
+                if (counted) return;
+                counted = true;
+                strip.querySelectorAll('.stat-num').forEach(el => {
+                    const target = parseInt(el.getAttribute('data-target') || el.textContent);
+                    const suffix = el.getAttribute('data-suffix') || '';
+                    let startTime = null;
+                    const dur = 1400;
+                    function step(ts) {
+                        if (!startTime) startTime = ts;
+                        const progress = Math.min((ts - startTime) / dur, 1);
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        el.textContent = Math.floor(eased * target) + suffix;
+                        if (progress < 1) requestAnimationFrame(step);
+                        else el.textContent = target + suffix;
+                    }
+                    requestAnimationFrame(step);
+                });
+                setTimeout(() => {
+                    strip.querySelectorAll('.stat-item').forEach(item => item.classList.add('stat-underline'));
+                    const stars = strip.querySelector('.stat-stars');
+                    if (stars) stars.classList.add('stars-vis');
+                }, 900);
+            }
+            const io = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) { runCountup(); io.disconnect(); }
+            }, { threshold: 0.35 });
+            io.observe(strip);
+        })();
+
+        // ========== CONTACT WIDGET ==========
+        (function() {
+            const btn = document.getElementById('widget-toggle');
+            const panel = document.getElementById('widget-panel');
+            if (!btn || !panel) return;
+
+            function trapFocus(e) {
+                if (!panel.classList.contains('open')) return;
+                const focusable = panel.querySelectorAll('a, button');
+                if (focusable.length === 0) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.key === 'Tab') {
+                    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+                }
+            }
+
+            function closePanel() {
+                panel.classList.remove('open');
+                panel.setAttribute('aria-hidden', 'true');
+                btn.setAttribute('aria-expanded', 'false');
+                btn.setAttribute('aria-label', 'Open contact options');
+                btn.querySelector('i').className = 'fa-solid fa-comment-dots';
+                document.removeEventListener('keydown', trapFocus);
+                document.removeEventListener('keydown', escapeHandler);
+            }
+
+            function openPanel() {
+                panel.classList.add('open');
+                panel.setAttribute('aria-hidden', 'false');
+                btn.setAttribute('aria-expanded', 'true');
+                btn.setAttribute('aria-label', 'Close contact options');
+                btn.querySelector('i').className = 'fa-solid fa-xmark';
+                const firstLink = panel.querySelector('a');
+                if (firstLink) firstLink.focus();
+                document.addEventListener('keydown', trapFocus);
+                document.addEventListener('keydown', escapeHandler);
+            }
+
+            function escapeHandler(e) {
+                if (e.key === 'Escape' && panel.classList.contains('open')) {
+                    closePanel();
+                    btn.focus();
+                }
+            }
+
+            btn.addEventListener('click', () => {
+                if (panel.classList.contains('open')) closePanel();
+                else openPanel();
+            });
+
+            document.addEventListener('click', (e) => {
+                if (panel.classList.contains('open') && !panel.contains(e.target) && e.target !== btn) {
+                    closePanel();
+                }
+            });
+        })();
+
+        // ========== HEADER SCROLL STATE ==========
+        (function() {
+            const header = document.getElementById('header');
+            if (!header) return;
+            let ticking = false;
+            window.addEventListener('scroll', () => {
+                if (!ticking) {
+                    requestAnimationFrame(() => {
+                        if (window.scrollY > 30) header.classList.add('scrolled');
+                        else header.classList.remove('scrolled');
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }, {passive: true});
+        })();
+
+        // ========== HERO SCROLL BUTTON ==========
+        document.getElementById('hero-scroll-btn')?.addEventListener('click', () => {
+            document.getElementById('trust-bar')?.scrollIntoView({behavior: 'smooth'});
+        });
+
+        // ========== TRUST SCORE ANIMAÇÃO ==========
+        (function() {
+            const circle = document.getElementById('trust-circle-fill');
+            if (!circle) return;
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    circle.style.strokeDashoffset = '20';
+                    observer.disconnect();
+                }
+            }, { threshold: 0.5 });
+            observer.observe(circle);
+        })();
+
+        // ========== FAQ FEEDBACK ==========
+        (function() {
+            document.querySelectorAll('.faq-panel details').forEach(detail => {
+                const feedback = document.createElement('div');
+                feedback.className = 'faq-feedback';
+                feedback.innerHTML = '<span>Was this helpful?</span> <button class="faq-helpful" aria-label="Helpful">👍</button> <button class="faq-not-helpful" aria-label="Not helpful">👎</button>';
+                const body = detail.querySelector('.faq-body');
+                if (body) body.appendChild(feedback);
+                feedback.querySelector('.faq-helpful')?.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    feedback.innerHTML = 'Thanks! 😊';
+                    if (window.gtag) gtag('event', 'faq_feedback', { event_category: 'engagement', event_label: 'helpful' });
+                });
+                feedback.querySelector('.faq-not-helpful')?.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    feedback.innerHTML = 'We’ll improve this. 🙏';
+                    if (window.gtag) gtag('event', 'faq_feedback', { event_category: 'engagement', event_label: 'not_helpful' });
+                });
+            });
+        })();
+
+        // ========== RESPOSTA RÁPIDA DINÂMICA ==========
+        (function() {
+            const replySpans = document.querySelectorAll('.hero-reply strong');
+            if (!replySpans.length) return;
+            const hour = new Date().getHours();
+            let estimated = 'under 1 hour';
+            if (hour >= 8 && hour < 20) estimated = 'within 12 minutes';
+            else if (hour >= 20 || hour < 6) estimated = 'first thing in the morning';
+            replySpans.forEach(s => {
+                if (s.textContent.includes('within the hour')) s.textContent = 'Renan replies ' + estimated + '.';
+            });
+        })();
+    </script>
+</body>
+</html>
